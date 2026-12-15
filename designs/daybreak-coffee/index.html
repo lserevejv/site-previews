@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daybreak Coffee · Order ahead, skip the line</title>
+<meta name="description" content="Sample coffee shop website by SereCloud: order-ahead with drink customization, live order status, loyalty card and events.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../kit/kit.css">
+<style>
+:root{--bg:#fff9f0;--bg2:#f5ead8;--ink:#2a1c12;--muted:#7b6656;--acc:#d9622b;--acc-ink:#fff;--card:#fffdf8;--line:rgba(42,28,18,.12);--r:22px;--fh:Fraunces,Georgia,serif;--fb:Inter,system-ui,sans-serif}
+h1,h2,h3{font-weight:800;letter-spacing:-.02em}
+.hero{padding:50px 0 80px;overflow:hidden}
+.hero .w{display:grid;gap:40px;align-items:center}
+@media(min-width:1000px){.hero .w{grid-template-columns:1.1fr .9fr}}
+.hero h1{font-size:clamp(50px,7.6vw,104px);line-height:.92;margin:16px 0 22px}
+.hero h1 span{color:var(--acc);font-style:italic}
+.cup{position:relative;aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:var(--shadow)}
+.cup img{width:100%;height:100%;object-fit:cover}
+.sticker{position:absolute;background:var(--ink);color:var(--bg);border-radius:50%;width:130px;height:130px;display:grid;place-items:center;text-align:center;font:800 18px/1.1 var(--fh);transform:rotate(-12deg);right:2%;top:4%;box-shadow:var(--shadow);animation:wob 6s ease-in-out infinite}
+@keyframes wob{50%{transform:rotate(-4deg) scale(1.04)}}
+.heroWrap{position:relative}
+.drinks{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.drink{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .3s var(--ease),box-shadow .3s}
+.drink:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.drink img{height:170px;width:100%;object-fit:cover}
+.drink div{padding:18px;display:grid;gap:6px;flex:1}
+.drink h3{font-size:21px}
+.drink .row2{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:8px}
+.drink .pr{font-weight:800}
+.ems{width:100%;height:170px;display:grid;place-items:center;font-size:64px;background:var(--bg2)}
+.loy{background:var(--ink);color:var(--bg);border-radius:28px;padding:44px;display:grid;gap:30px;align-items:center}
+@media(min-width:900px){.loy{grid-template-columns:1fr 1fr}}
+.loy .k-stamps i{border-color:rgba(255,255,255,.25)}
+.evs{display:grid;gap:14px}
+.ev{display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 22px}
+.ev .d{text-align:center;font-weight:800;line-height:1;background:var(--bg2);border-radius:14px;padding:10px 14px}
+.ev .d b{display:block;font:800 28px var(--fh)}
+.ev .d small{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+@media(max-width:600px){.ev{grid-template-columns:auto 1fr}.ev .btn{grid-column:1/-1}}
+.opt-g{display:grid;gap:8px}
+.opt-g>b{font-size:14px}
+.opt-g .row3{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+.opt-g .k-choice>span{text-align:center;padding:12px 6px}
+</style>
+</head>
+<body>
+<header class="k-nav"><div class="w">
+  <a class="k-brand" href="#top" style="font-weight:800">☀︎ Daybreak</a>
+  <nav class="k-links" aria-label="Main"><a href="#order">Order ahead</a><a href="#rewards">Rewards</a><a href="#events">Events</a><a href="#visit">Visit</a><button class="k-cart-btn" data-noun="order" data-ref="DB" data-from="06:30" data-until="18:00" data-prep="8" data-steps="Order received|Barista is making it|Ready on the pickup shelf">Bag <b>0</b></button></nav>
+  <button class="k-burger" aria-label="Menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="w">
+  <div class="k-rv"><span class="eyebrow">Neighborhood coffee · St. Armands</span><h1>Good coffee, <span>no line.</span></h1>
+    <p class="lede">Order from your phone, walk in, grab it off the shelf. Beans roasted in small batches every Tuesday, pastries baked before sunrise.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px"><a class="btn" href="#order">Start an order</a><a class="btn ghost" href="#rewards">Free drink on us</a></div>
+    <p style="margin-top:24px" data-hours='{"0":"7-15","1":"6.5-18","2":"6.5-18","3":"6.5-18","4":"6.5-18","5":"6.5-18","6":"7-17"}'></p></div>
+  <div class="heroWrap k-rv"><div class="cup"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1000&q=70" alt="Latte art in a ceramic cup"></div><div class="sticker">Ready in<br>8 min</div></div>
+</div></section>
+
+<section class="sec alt" id="order"><div class="w">
+  <div class="head"><div><span class="eyebrow">Order ahead</span><h2 class="h2">What can we get you?</h2></div><p class="lede" style="max-width:38ch">Tap a drink to choose size and milk. Your bag is at the top right.</p></div>
+  <div class="k-tabs"><button data-tab="c:all" aria-selected="true">Everything</button><button data-tab="c:esp">Espresso</button><button data-tab="c:cold">Cold</button><button data-tab="c:bake">Bakery</button></div>
+  <div class="drinks">
+    <article class="drink" data-panel="c:esp"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=70" alt="Latte" loading="lazy"><div><h3>Honey oat latte</h3><p class="muted">Local wildflower honey, oat milk, a pinch of cinnamon.</p><div class="row2"><span class="pr">$5.75</span><button class="btn sm" data-add data-custom="#opts" data-name="Honey oat latte" data-price="5.75">Customize</button></div></div></article>
+    <article class="drink" data-panel="c:esp"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=600&q=70" alt="Cappuccino" loading="lazy"><div><h3>Cappuccino</h3><p class="muted">Double shot, velvety foam, the classic.</p><div class="row2"><span class="pr">$4.50</span><button class="btn sm" data-add data-custom="#opts" data-name="Cappuccino" data-price="4.50">Customize</button></div></div></article>
+    <article class="drink" data-panel="c:esp"><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=70" alt="Pour over" loading="lazy"><div><h3>Pour-over of the week</h3><p class="muted">This week: Ethiopia Guji, notes of peach and jasmine.</p><div class="row2"><span class="pr">$5.00</span><button class="btn sm" data-add data-name="Pour-over" data-price="5">+ Add</button></div></div></article>
+    <article class="drink" data-panel="c:cold"><div class="ems" aria-hidden="true">🧊</div><div><h3>Cold brew</h3><p class="muted">Steeped 18 hours. Smooth, chocolatey, strong.</p><div class="row2"><span class="pr">$4.75</span><button class="btn sm" data-add data-custom="#opts" data-name="Cold brew" data-price="4.75">Customize</button></div></div></article>
+    <article class="drink" data-panel="c:cold"><div class="ems" aria-hidden="true">🍵</div><div><h3>Iced matcha</h3><p class="muted">Ceremonial matcha whisked to order over milk.</p><div class="row2"><span class="pr">$5.50</span><button class="btn sm" data-add data-custom="#opts" data-name="Iced matcha" data-price="5.50">Customize</button></div></div></article>
+    <article class="drink" data-panel="c:bake"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=70" alt="Sourdough loaves" loading="lazy"><div><h3>Seeded sourdough loaf</h3><p class="muted">Baked this morning. Usually gone by noon.</p><div class="row2"><span class="pr">$9.00</span><button class="btn sm" data-add data-name="Seeded sourdough loaf" data-price="9">+ Add</button></div></div></article>
+    <article class="drink" data-panel="c:bake"><div class="ems" aria-hidden="true">🥐</div><div><h3>Butter croissant</h3><p class="muted">72-hour laminated dough, French butter.</p><div class="row2"><span class="pr">$4.25</span><button class="btn sm" data-add data-name="Butter croissant" data-price="4.25">+ Add</button></div></div></article>
+    <article class="drink" data-panel="c:bake"><div class="ems" aria-hidden="true">🍪</div><div><h3>Brown butter cookie</h3><p class="muted">Sea salt, dark chocolate chunks.</p><div class="row2"><span class="pr">$3.50</span><button class="btn sm" data-add data-name="Brown butter cookie" data-price="3.5">+ Add</button></div></div></article>
+  </div>
+</div></section>
+
+<section class="sec" id="rewards"><div class="w">
+  <div class="loy k-rv">
+    <div><span class="eyebrow" style="color:#f6a36f">Daybreak rewards</span><h2 class="h2">Buy nine, the tenth is ours.</h2><p style="opacity:.8;max-width:42ch">No app to download. Your card lives on your phone number. Try it: tap "Add a visit".</p>
+      <div style="display:flex;gap:10px;margin-top:22px;flex-wrap:wrap"><button class="btn" id="stampBtn">Add a visit</button><button class="btn ghost" style="color:#fff" id="stampReset">Reset card</button></div></div>
+    <div><div class="k-stamps" id="stamps" aria-live="polite"></div><p style="margin-top:14px;font-weight:700" id="stampTxt"></p></div>
+  </div>
+</div></section>
+
+<section class="sec alt" id="events"><div class="w">
+  <div class="head"><div><span class="eyebrow">Events</span><h2 class="h2">This month at Daybreak</h2></div></div>
+  <div class="evs" id="evlist"></div>
+</div></section>
+
+<section class="sec"><div class="w split">
+  <div class="ph k-rv" style="aspect-ratio:4/3"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1100&q=70" alt="Inside Daybreak Coffee" loading="lazy"></div>
+  <div class="k-rv"><span class="eyebrow">Our story</span><h2 class="h2">Started with one espresso cart.</h2><p class="lede">In 2016 we sold coffee from a cart at the Saturday farmers market. Our regulars followed us to this corner. We still know most of them by name and order.</p>
+    <div class="k-gal" style="margin-top:26px;grid-template-columns:repeat(3,1fr)">
+      <button><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=400&q=70" data-big="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1600&q=75" alt="The bar" loading="lazy"></button>
+      <button><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=400&q=70" data-big="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1600&q=75" alt="Pour-over station" loading="lazy"></button>
+      <button><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=400&q=70" data-big="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1600&q=75" alt="Lattes to share" loading="lazy"></button>
+    </div></div>
+</div></section>
+
+<section class="sec alt" id="visit"><div class="w split">
+  <div class="k-rv"><span class="eyebrow">Visit</span><h2 class="h2">27 Harding Circle</h2><p class="lede" style="margin-bottom:20px">Dogs welcome on the patio. Free Wi-Fi, outlets at every table.</p><div class="k-hours" data-hours='{"0":"7-15","1":"6.5-18","2":"6.5-18","3":"6.5-18","4":"6.5-18","5":"6.5-18","6":"7-17"}'></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:22px"><button class="btn" data-open="#cater">Catering & coffee boxes</button><a class="btn ghost" href="tel:+19415550110">(941) 555-0110</a></div></div>
+  <div class="k-map k-rv" role="img" aria-label="Map showing Daybreak Coffee"></div>
+</div></section>
+</main>
+
+<footer class="k-foot"><div class="w">
+  <div class="grid g4">
+    <div><span class="k-brand" style="color:var(--bg)">☀︎ Daybreak</span><p style="margin-top:12px">Small-batch coffee and pastries on St. Armands.</p></div>
+    <div><h4>Order</h4><a href="#order">Order ahead</a><a href="#rewards">Rewards</a><button class="link" style="color:inherit;text-decoration:none;font-weight:400;padding:4px 0;display:block" data-open="#cater">Catering</button></div>
+    <div><h4>Say hi</h4><a href="tel:+19415550110">(941) 555-0110</a><a href="mailto:hi@daybreak.example">hi@daybreak.example</a></div>
+    <div><h4>New roasts</h4><p>One email when a new bean lands.</p><form class="k-sub" novalidate><input type="email" required placeholder="you@email.com" aria-label="Email"><button class="btn sm">Join</button></form></div>
+  </div>
+  <div class="base"><span>© <span id="y"></span> Daybreak Coffee (sample business)</span><span>Website by <a href="/" style="display:inline;color:#fff" target="_top">SereCloud</a></span></div>
+</div></footer>
+
+<dialog class="k-dlg k-custom" id="opts"><div class="dh"><h3 data-cname>Drink</h3><button class="k-x" data-close aria-label="Close">×</button></div><div class="db">
+  <form class="k-f" novalidate>
+    <div class="opt-g"><b>Size</b><div class="row3">
+      <label class="k-choice"><input type="radio" name="size" data-label="12 oz" data-delta="0" checked><span><b>Small</b><small>12 oz</small></span></label>
+      <label class="k-choice"><input type="radio" name="size" data-label="16 oz" data-delta="0.75"><span><b>Medium</b><small>+$0.75</small></span></label>
+      <label class="k-choice"><input type="radio" name="size" data-label="20 oz" data-delta="1.25"><span><b>Large</b><small>+$1.25</small></span></label></div></div>
+    <div class="opt-g"><b>Milk</b><div class="row3">
+      <label class="k-choice"><input type="radio" name="milk" data-label="Whole milk" data-delta="0" checked><span>Whole</span></label>
+      <label class="k-choice"><input type="radio" name="milk" data-label="Oat" data-delta="0.75"><span>Oat +.75</span></label>
+      <label class="k-choice"><input type="radio" name="milk" data-label="Almond" data-delta="0.75"><span>Almond +.75</span></label>
+      <label class="k-choice"><input type="radio" name="milk" data-label="No milk" data-delta="0"><span>None</span></label></div></div>
+    <div class="opt-g"><b>Extras</b><div class="row3">
+      <label class="k-choice"><input type="checkbox" name="x1" data-label="Extra shot" data-delta="1"><span>Extra shot +$1</span></label>
+      <label class="k-choice"><input type="checkbox" name="x2" data-label="Vanilla" data-delta="0.6"><span>Vanilla +.60</span></label>
+      <label class="k-choice"><input type="checkbox" name="x3" data-label="Iced" data-delta="0"><span>Make it iced</span></label></div></div>
+    <button class="btn block" type="submit">Add to bag · <span data-cprice>$0</span></button>
+  </form>
+</div></dialog>
+
+<dialog class="k-dlg" id="rsvp"><div class="dh"><h3>RSVP: <span id="evName"></span></h3><button class="k-x" data-close aria-label="Close">×</button></div><div class="db">
+  <form class="k-simple k-f" data-ref="RSVP" novalidate>
+    <input type="hidden" name="ev" id="evIn">
+    <div class="row"><label class="fl">Name<input name="rname" required autocomplete="name"></label><label class="fl">Email<input name="remail" type="email" required autocomplete="email"></label></div>
+    <label class="fl">How many?<select name="rn"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+    <p class="k-err"></p><button class="btn block" type="submit">Save my spot</button>
+  </form>
+  <div class="k-done"><div class="k-check"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><h3>You're on the list.</h3><p class="muted"><b data-out="rn"></b> spot(s) saved for <b data-out="ev"></b>. See you there!</p><span class="k-ref" data-out="ref"></span><div class="k-acts" style="margin-top:20px"><button class="btn" data-close>Done</button></div></div>
+</div></dialog>
+
+<dialog class="k-dlg" id="cater"><div class="dh"><h3>Catering & coffee boxes</h3><button class="k-x" data-close aria-label="Close">×</button></div><div class="db">
+  <form class="k-simple k-f" data-ref="CAT" novalidate>
+    <div class="row"><label class="fl">What do you need?<select name="what" required><option value="">Choose…</option><option>Coffee box (serves 10)</option><option>Coffee + pastry box (serves 10)</option><option>Office breakfast (25+)</option></select></label><label class="fl">Date<input name="cdate" type="date" required></label></div>
+    <div class="row"><label class="fl">Name<input name="cname" required></label><label class="fl">Email<input name="cmail" type="email" required></label></div>
+    <p class="k-err"></p><button class="btn block" type="submit">Request a quote</button>
+  </form>
+  <div class="k-done"><div class="k-check"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><h3>Request received.</h3><p class="muted">We'll confirm your <b data-out="what"></b> by email within a few hours.</p><span class="k-ref" data-out="ref"></span><div class="k-acts" style="margin-top:20px"><button class="btn" data-close>Done</button></div></div>
+</div></dialog>
+
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+window.K=window.K||{};K.hooks=K.hooks||{};
+// events, dated relative to today so they're always upcoming
+(()=>{const ev=[['Latte art 101',6,'Thu 6:30 PM · $15 · cups included'],['Open mic & decaf',9,'Sun 4 PM · free'],['Cupping: new Colombia lot',13,'Thu 7 PM · free, 12 seats'],['Pup cup Saturday',16,'All day · free puppuccinos']];const M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  document.getElementById('evlist').innerHTML=ev.map(([n,d,t])=>{const x=new Date();x.setDate(x.getDate()+d);return `<div class="ev k-rv in"><div class="d"><b>${x.getDate()}</b><small>${M[x.getMonth()]}</small></div><div><h3 style="font-size:21px">${n}</h3><p class="muted">${t}</p></div><button class="btn sm" data-open="#rsvp" data-ev="${n}">RSVP</button></div>`}).join('');})();
+K.hooks['open:rsvp']=(b)=>{document.getElementById('evName').textContent=b.dataset.ev;const i=document.getElementById('evIn');i.value=b.dataset.ev;i.dataset.label=b.dataset.ev;const f=document.querySelector('#rsvp form');f.hidden=false;f.nextElementSibling.classList.remove('on');};
+// loyalty card
+(()=>{const box=document.getElementById('stamps'),txt=document.getElementById('stampTxt');let n=+(localStorage.getItem('db-stamps')||3);
+  const draw=()=>{box.innerHTML=Array.from({length:10},(_,i)=>`<i class="${i<n?'on':''}">${i===9?'☕':i<n?'✓':''}</i>`).join('');txt.textContent=n>=10?'Your next drink is free! 🎉':`${n} of 10. ${10-n} more for a free drink.`;};
+  document.getElementById('stampBtn').onclick=()=>{if(n>=10){n=0;K.toast('Free drink redeemed. Enjoy!');}else{n++;if(n===10)K.toast('Free drink unlocked!');}localStorage.setItem('db-stamps',n);draw();};
+  document.getElementById('stampReset').onclick=()=>{n=0;localStorage.setItem('db-stamps',0);draw();};draw();})();
+</script>
+<script src="../kit/kit.js"></script>
+</body>
+</html>

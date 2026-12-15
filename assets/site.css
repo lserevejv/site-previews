@@ -30,8 +30,8 @@ header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.86);ba
 header.site.scrolled{border-color:var(--line);box-shadow:0 8px 30px -20px rgba(14,14,18,.3)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 20px;max-width:1200px;margin:0 auto}
 .logo{display:flex;align-items:center;gap:10px;font-family:"Inter Tight",sans-serif;font-weight:800;font-size:21px;letter-spacing:-.02em;text-decoration:none}
-.logo svg{transition:transform .5s var(--ease)}
-.logo:hover svg{transform:rotate(-10deg) scale(1.08)}
+.logo svg,.logo img{transition:transform .5s var(--ease)}
+.logo:hover svg,.logo:hover img{transform:rotate(-10deg) scale(1.08)}
 .nav nav{display:flex;gap:4px;align-items:center}
 .nav nav a.t{text-decoration:none;font-weight:600;color:var(--soft);padding:8px 12px;border-radius:999px;transition:background .2s,color .2s}
 .nav nav a.t:hover,.nav nav a.t[aria-current=page]{color:var(--ink);background:var(--warm)}
@@ -82,7 +82,7 @@ header.site.scrolled{border-color:var(--line);box-shadow:0 8px 30px -20px rgba(1
 @media(min-width:900px){.band{grid-template-columns:auto 1fr auto}}
 .band h3{font-size:clamp(28px,3.4vw,40px)}
 .band p{color:#c7c8cf}
-.seal{width:120px;height:120px;animation:spin 18s linear infinite}
+.seal{width:120px;height:120px;flex:none}.seal .ring{transform-origin:60px 60px;animation:spin 22s linear infinite}@media(prefers-reduced-motion:reduce){.seal .ring{animation:none}}
 @keyframes spin{to{transform:rotate(360deg)}}
 
 /* page hero (inner pages) */
@@ -146,3 +146,5 @@ footer.site .base{grid-column:1/-1;border-top:1px solid var(--line);padding-top:
 .prose ul,.prose ol{padding-left:24px;margin-bottom:16px;display:grid;gap:8px}
 .prose code{background:var(--warm);padding:2px 6px;border-radius:6px;font-size:.92em}
 .prose .callout{background:var(--warm);border-left:4px solid var(--hot);border-radius:0 14px 14px 0;padding:18px 20px;margin:22px 0}
+
+footer.site a.logo{display:inline-flex;gap:10px;color:var(--ink);padding:0;margin-bottom:4px}

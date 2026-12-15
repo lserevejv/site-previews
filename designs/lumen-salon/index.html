@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumen Salon & Spa · Hair, color, nails and massage</title>
+<meta name="description" content="Sample salon website by SereCloud: online booking with stylist choice, service menu, memberships and gift cards.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../kit/kit.css">
+<style>
+:root{--bg:#fbf8f6;--bg2:#f3ece7;--ink:#2b2321;--muted:#7a6d68;--acc:#a8685a;--acc-ink:#fff;--card:#fff;--line:rgba(43,35,33,.11);--r:20px;--fh:'Cormorant Garamond',Georgia,serif;--fb:'DM Sans',system-ui,sans-serif}
+h1,h2,h3{font-weight:500}
+.h2{font-size:clamp(38px,5vw,62px)}
+.btn{border-radius:999px;letter-spacing:.02em}
+.hero{padding:40px 0 90px}
+.hero .w{display:grid;gap:40px;align-items:center}
+@media(min-width:1000px){.hero .w{grid-template-columns:1fr 1.05fr}}
+.hero h1{font-size:clamp(54px,8vw,110px);line-height:.92;margin:16px 0 22px}
+.hero h1 i{color:var(--acc)}
+.collage{position:relative;height:clamp(420px,52vw,620px)}
+.collage .ph{position:absolute;box-shadow:var(--shadow)}
+.collage .a{inset:0 30% 18% 0;border-radius:200px 200px 24px 24px}
+.collage .b{right:0;bottom:0;width:46%;height:56%;border-radius:24px}
+.collage .pill{position:absolute;left:6%;bottom:6%;background:#fff;border-radius:999px;padding:12px 18px;font-weight:700;font-size:14px;box-shadow:var(--shadow);display:flex;gap:10px;align-items:center;z-index:2}
+.collage .pill i{width:10px;height:10px;border-radius:50%;background:#3aa76d}
+.svc-row{display:grid;grid-template-columns:1fr auto auto;gap:4px 18px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.svc-row h4{font:500 24px var(--fh)}
+.svc-row p{grid-column:1;color:var(--muted);font-size:15px}
+.svc-row .dur{color:var(--muted);font-size:14px;font-weight:500;grid-row:1}
+.svc-row .pr{font-weight:700;grid-row:1}
+.svc-row .btn{grid-column:2/4;justify-self:end}
+.team img{aspect-ratio:3/4;width:100%;object-fit:cover;border-radius:var(--r);margin-bottom:14px;transition:transform .5s var(--ease)}
+.team .card{padding:14px;background:transparent;border:0}
+.team .card:hover img{transform:translateY(-6px)}
+.team h3{font-size:28px}
+.team .tagline{color:var(--acc);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.mem{display:grid;gap:20px}
+@media(min-width:900px){.mem{grid-template-columns:repeat(3,1fr)}}
+.mem .card{display:flex;flex-direction:column;gap:12px;padding:32px;border-radius:24px}
+.mem .card.hot{background:var(--ink);color:var(--bg)}
+.mem .card.hot .muted{color:#cbbdb7}
+.mem .price{font:500 52px/1 var(--fh)}
+.mem ul{list-style:none;display:grid;gap:8px;margin:8px 0 16px}
+.mem li::before{content:"✓  ";color:var(--acc);font-weight:700}
+.pick{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.pick .k-choice>span{text-align:center}
+.svcpick{display:grid;gap:10px}
+.svcpick .k-choice>span{display:flex;justify-content:space-between;gap:14px;align-items:center}
+.svcpick input[type=checkbox]+span::before{content:"";width:20px;height:20px;border-radius:6px;border:1.5px solid var(--line);flex:none;order:-1}
+.svcpick input:checked+span::before{background:var(--acc);border-color:var(--acc);box-shadow:inset 0 0 0 3px #fff}
+.quote{font:italic 500 clamp(28px,3.4vw,44px)/1.2 var(--fh);max-width:22ch}
+</style>
+</head>
+<body>
+<header class="k-nav"><div class="w">
+  <a class="k-brand" href="#top" style="font-size:28px;font-weight:600">Lumen</a>
+  <nav class="k-links" aria-label="Main"><a href="#services">Services</a><a href="#team">Stylists</a><a href="#membership">Membership</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a><button class="link" style="text-decoration:none;color:inherit;font-weight:600;font-size:15px;opacity:.85;padding:8px 12px" data-open="#gift">Gift cards</button><a class="btn sm" href="#" data-open="#book">Book now</a></nav>
+  <button class="k-burger" aria-label="Menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="w">
+  <div class="k-rv">
+    <span class="eyebrow">Salon & spa · Lakewood Ranch</span>
+    <h1>Leave feeling like <i>yourself</i> again.</h1>
+    <p class="lede">Cuts, color, nails and massage in one calm, light-filled studio. Book online in under a minute and pick the stylist you like.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:30px"><button class="btn" data-open="#book">Book an appointment</button><a class="btn ghost" href="#services">See services & prices</a></div>
+    <p style="margin-top:26px" data-hours='{"0":"closed","1":"closed","2":"9-19","3":"9-19","4":"9-20","5":"9-19","6":"8-17"}'></p>
+  </div>
+  <div class="collage k-rv">
+    <div class="ph a"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=70" alt="Lumen salon floor"></div>
+    <div class="ph b"><img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=800&q=70" alt="Stylist blow-drying a client"></div>
+    <div class="pill"><i></i>Online booking, 24/7</div>
+  </div>
+</div></section>
+
+<section class="sec alt" id="services"><div class="w">
+  <div class="head"><div><span class="eyebrow">Services</span><h2 class="h2">Menu & prices</h2></div><p class="lede" style="max-width:42ch">Prices start with a Stylist; Senior and Master stylists add 15–30%. Book any service right from this list.</p></div>
+  <div class="k-tabs"><button data-tab="s:all" aria-selected="true">All</button><button data-tab="s:hair">Hair</button><button data-tab="s:color">Color</button><button data-tab="s:spa">Spa</button><button data-tab="s:nails">Nails</button></div>
+  <div>
+    <div class="svc-row" data-panel="s:hair"><h4>Women's cut & style</h4><span class="dur">60 min</span><span class="pr">$75+</span><p>Consultation, wash, precision cut and blowout.</p><button class="btn sm" data-open="#book" data-svc="cut">Book</button></div>
+    <div class="svc-row" data-panel="s:hair"><h4>Men's cut</h4><span class="dur">30 min</span><span class="pr">$40+</span><p>Clipper or scissor cut, hot towel finish.</p><button class="btn sm" data-open="#book" data-svc="mens">Book</button></div>
+    <div class="svc-row" data-panel="s:hair"><h4>Blowout</h4><span class="dur">45 min</span><span class="pr">$50</span><p>Wash and a smooth, voluminous finish that lasts days.</p><button class="btn sm" data-open="#book" data-svc="blow">Book</button></div>
+    <div class="svc-row" data-panel="s:color"><h4>Balayage</h4><span class="dur">3 hr</span><span class="pr">$220+</span><p>Hand-painted, soft grow-out. Includes toner and style.</p><button class="btn sm" data-open="#book" data-svc="bal">Book</button></div>
+    <div class="svc-row" data-panel="s:color"><h4>Single-process color</h4><span class="dur">90 min</span><span class="pr">$110+</span><p>Root touch-up or all-over color with gloss.</p><button class="btn sm" data-open="#book" data-svc="color">Book</button></div>
+    <div class="svc-row" data-panel="s:spa"><h4>Swedish massage</h4><span class="dur">60 min</span><span class="pr">$95</span><p>Full-body relaxation with warm oil and aromatherapy.</p><button class="btn sm" data-open="#book" data-svc="mass">Book</button></div>
+    <div class="svc-row" data-panel="s:spa"><h4>Signature facial</h4><span class="dur">60 min</span><span class="pr">$110</span><p>Double cleanse, exfoliation, mask and lymphatic massage.</p><button class="btn sm" data-open="#book" data-svc="facial">Book</button></div>
+    <div class="svc-row" data-panel="s:nails"><h4>Gel manicure</h4><span class="dur">45 min</span><span class="pr">$45</span><p>Shape, cuticle care and long-wear gel polish.</p><button class="btn sm" data-open="#book" data-svc="mani">Book</button></div>
+    <div class="svc-row" data-panel="s:nails"><h4>Spa pedicure</h4><span class="dur">60 min</span><span class="pr">$60</span><p>Soak, scrub, mask, massage and polish.</p><button class="btn sm" data-open="#book" data-svc="pedi">Book</button></div>
+  </div>
+</div></section>
+
+<section class="sec" id="team"><div class="w">
+  <div class="head"><div><span class="eyebrow">Our stylists</span><h2 class="h2">Meet the team</h2></div><p class="lede" style="max-width:40ch">Pick one when you book, or choose "first available."</p></div>
+  <div class="grid g4 team">
+    <div class="card k-rv"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&h=800&q=70" alt="Ava Morales" loading="lazy"><span class="tagline">Master stylist · Color</span><h3>Ava Morales</h3><p class="muted">14 years. Lived-in blondes and dimensional brunettes.</p><button class="link" data-open="#book" data-sty="ava">Book with Ava</button></div>
+    <div class="card k-rv"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=600&h=800&q=70" alt="Nora Kim" loading="lazy"><span class="tagline">Senior stylist · Cuts</span><h3>Nora Kim</h3><p class="muted">Precision bobs, curly cuts and short hair that grows out well.</p><button class="link" data-open="#book" data-sty="nora">Book with Nora</button></div>
+    <div class="card k-rv"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&h=800&q=70" alt="Mia Santos" loading="lazy"><span class="tagline">Esthetician · Spa</span><h3>Mia Santos</h3><p class="muted">Facials and massage. Calm hands, zero upselling.</p><button class="link" data-open="#book" data-sty="mia">Book with Mia</button></div>
+    <div class="card k-rv"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&h=800&q=70" alt="Jess Patel" loading="lazy"><span class="tagline">Nail artist</span><h3>Jess Patel</h3><p class="muted">Clean gel work and hand-painted nail art.</p><button class="link" data-open="#book" data-sty="jess">Book with Jess</button></div>
+  </div>
+</div></section>
+
+<section class="sec alt" id="membership"><div class="w">
+  <div class="head"><div><span class="eyebrow">Membership</span><h2 class="h2">Look after yourself monthly.</h2></div></div>
+  <div class="mem">
+    <div class="card k-rv"><b>Glow</b><div class="price">$59<span style="font-size:20px">/mo</span></div><ul><li>One blowout or gel manicure</li><li>10% off retail</li><li>Priority booking</li></ul><button class="btn ghost" data-open="#join" data-plan="Glow">Choose Glow</button></div>
+    <div class="card hot k-rv"><b>Radiant <span class="tag" style="background:rgba(255,255,255,.15);color:#fff">Most popular</span></b><div class="price">$99<span style="font-size:20px">/mo</span></div><ul><li>One facial or massage</li><li>15% off all services</li><li>Free birthday blowout</li></ul><button class="btn" data-open="#join" data-plan="Radiant">Choose Radiant</button></div>
+    <div class="card k-rv"><b>Luminous</b><div class="price">$179<span style="font-size:20px">/mo</span></div><ul><li>Two services of your choice</li><li>20% off color</li><li>Guest pass every quarter</li></ul><button class="btn ghost" data-open="#join" data-plan="Luminous">Choose Luminous</button></div>
+  </div>
+</div></section>
+
+<section class="sec" id="gallery"><div class="w">
+  <div class="head"><div><span class="eyebrow">Inside Lumen</span><h2 class="h2">Recent work</h2></div><p class="muted">Tap to enlarge.</p></div>
+  <div class="k-gal">
+    <button><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=70" data-big="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1600&q=75" alt="Soft balayage, by Ava" loading="lazy"></button>
+    <button><img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=600&q=70" data-big="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=1600&q=75" alt="Bob and blowout, by Nora" loading="lazy"></button>
+    <button><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=600&q=70" data-big="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1600&q=75" alt="Massage room" loading="lazy"></button>
+    <button><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=600&q=70" data-big="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1600&q=75" alt="Spa products" loading="lazy"></button>
+  </div>
+  <div style="margin-top:70px;display:grid;gap:18px;justify-items:center;text-align:center" class="k-rv"><span class="k-stars">★★★★★</span><p class="quote">"Nora finally gave me a cut that looks good on day five, not just day one."</p><span class="muted">Rachel W. · sample review</span></div>
+</div></section>
+
+<section class="sec alt" id="visit"><div class="w split">
+  <div class="k-rv"><span class="eyebrow">Visit</span><h2 class="h2">8130 Lakewood Main St, Suite 104</h2><p class="lede" style="margin-bottom:20px">Free parking out front. Please arrive five minutes early for your first visit.</p>
+    <div class="k-hours" data-hours='{"0":"closed","1":"closed","2":"9-19","3":"9-19","4":"9-20","5":"9-19","6":"8-17"}'></div>
+    <div class="k-acc" style="margin-top:26px"><details><summary>Cancellation policy</summary><p>Change or cancel up to 24 hours ahead at no charge. Later cancellations are charged 50% of the service.</p></details><details><summary>Running late?</summary><p>Call us. We'll do our best, but after 15 minutes we may need to shorten or reschedule.</p></details></div></div>
+  <div class="k-map k-rv" role="img" aria-label="Map showing Lumen Salon"></div>
+</div></section>
+</main>
+
+<footer class="k-foot"><div class="w">
+  <div class="grid g4">
+    <div><span class="k-brand" style="color:#fff;font-size:30px">Lumen</span><p style="margin-top:12px">Salon & spa in Lakewood Ranch.</p></div>
+    <div><h4>Book</h4><button class="link" style="color:inherit;text-decoration:none;font-weight:400;padding:4px 0;display:block" data-open="#book">Book online</button><a href="#services">Services & prices</a><a href="#membership">Membership</a></div>
+    <div><h4>Contact</h4><a href="tel:+19415550177">(941) 555-0177</a><a href="mailto:hello@lumen.example">hello@lumen.example</a></div>
+    <div><h4>Offers</h4><p>Monthly openings and member perks.</p><form class="k-sub" novalidate><input type="email" required placeholder="you@email.com" aria-label="Email"><button class="btn sm">Join</button></form></div>
+  </div>
+  <div class="base"><span>© <span id="y"></span> Lumen Salon & Spa (sample business)</span><span>Website by <a href="/" style="display:inline;color:#fff" target="_top">SereCloud</a></span></div>
+</div></footer>
+
+<dialog class="k-dlg k-wide" id="book"><div class="dh"><h3>Book an appointment</h3><button class="k-x" data-close aria-label="Close">×</button></div><div class="db">
+  <form class="k-wiz k-f" data-wiz="salon" data-ref="LUM" novalidate>
+    <fieldset class="k-step" data-title="Services" data-msg="Pick at least one service.">
+      <legend>What are we doing?</legend>
+      <div class="svcpick" data-min-check="1">
+        <label class="k-choice"><input type="checkbox" name="svc" value="cut" data-label="Women's cut & style" data-p="75" data-m="60"><span><b>Women's cut & style</b><small>60 min · $75</small></span></label>
+        <label class="k-choice"><input type="checkbox" name="svc" value="mens" data-label="Men's cut" data-p="40" data-m="30"><span><b>Men's cut</b><small>30 min · $40</small></span></label>
+        <label class="k-choice"><input type="checkbox" name="svc" value="blow" data-label="Blowout" data-p="50" data-m="45"><span><b>Blowout</b><small>45 min · $50</small></span></label>
+        <label class="k-choice"><input type="checkbox" name="svc" value="bal" data-label="Balayage" data-p="220" data-m="180"><span><b>Balayage</b><small>3 hr · $220</small></span></label>
+        <label class="k-choice"><input type="checkbox" name="svc" value="color" data-label="Single-process color" data-p="110" data-m="90"><span><b>Single-process color</b><small>90 min · $110</small></span></label>
+        <label class="k-choice"><input type="checkbox" name="svc" value="mass" data-label="Swedish massage" data-p="95" data-m="60"><span><b>Swedish massage</b><small>60 min · $95</small></span></label>
+        <label class="k-choice"><input type="checkbox" name="svc" value="facial" data-label="Signature facial" data-p="110" data-m="60"><span><b>Signature facial</b><small>60 min · $110</small></span></label>
+        <label class="k-choice"><input type="checkbox" name="svc" value="mani" data-label="Gel manicure" data-p="45" data-m="45"><span><b>Gel manicure</b><small>45 min · $45</small></span></label>
+        <label class="k-choice"><input type="checkbox" name="svc" value="pedi" data-label="Spa pedicure" data-p="60" data-m="60"><span><b>Spa pedicure</b><small>60 min · $60</small></span></label>
+      </div>
+      <div class="k-sum"><div><span>Estimated total</span><span data-out="total"></span></div><div><span>Time in chair</span><span data-out="mins"></span></div></div>
+      <p class="k-err"></p><div class="k-nav2"><span></span><button class="btn k-next" type="button">Continue</button></div>
+    </fieldset>
+    <fieldset class="k-step" data-title="Stylist">
+      <legend>Who would you like?</legend>
+      <div class="pick">
+        <label class="k-choice"><input type="radio" name="sty" value="any" data-label="First available" required checked><span><span style="width:64px;height:64px;border-radius:50%;display:grid;place-items:center;margin:0 auto 10px;background:var(--bg2);font-size:26px">✦</span><b>First available</b><small>Fastest</small></span></label>
+        <label class="k-choice"><input type="radio" name="sty" value="ava" data-label="Ava Morales"><span><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&h=160&q=70" alt="" style="margin:0 auto 10px"><b>Ava</b><small>Master</small></span></label>
+        <label class="k-choice"><input type="radio" name="sty" value="nora" data-label="Nora Kim"><span><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=160&h=160&q=70" alt="" style="margin:0 auto 10px"><b>Nora</b><small>Senior</small></span></label>
+        <label class="k-choice"><input type="radio" name="sty" value="mia" data-label="Mia Santos"><span><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&h=160&q=70" alt="" style="margin:0 auto 10px"><b>Mia</b><small>Spa</small></span></label>
+        <label class="k-choice"><input type="radio" name="sty" value="jess" data-label="Jess Patel"><span><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=160&h=160&q=70" alt="" style="margin:0 auto 10px"><b>Jess</b><small>Nails</small></span></label>
+      </div>
+      <p class="k-err"></p><div class="k-nav2"><button class="btn ghost k-back" type="button">Back</button><button class="btn k-next" type="button">Continue</button></div>
+    </fieldset>
+    <fieldset class="k-step" data-title="Time">
+      <legend>Pick a time</legend>
+      <div class="k-days" data-name="date" data-count="14" data-closed="0,1"></div>
+      <div class="k-times" data-name="time" data-for="date" data-slots="09:00-18:00" data-slots4="09:00-19:00" data-slots6="08:00-16:00" data-step="30" data-busy=".45"></div>
+      <p class="k-err"></p><div class="k-nav2"><button class="btn ghost k-back" type="button">Back</button><button class="btn k-next" type="button">Continue</button></div>
+    </fieldset>
+    <fieldset class="k-step" data-title="Details">
+      <legend>Your details</legend>
+      <div class="row"><label class="fl">Name<input name="name" required autocomplete="name"></label><label class="fl">Mobile<input name="phone" type="tel" required pattern=".*(\d\D*){7,}" autocomplete="tel"></label></div>
+      <label class="fl">Email<input name="email" type="email" required autocomplete="email"></label>
+      <label style="display:flex;gap:10px;align-items:center;font-weight:600"><input type="checkbox" name="first" data-label="Yes" style="width:18px;height:18px;accent-color:var(--acc)">This is my first visit</label>
+      <div class="k-sum"><div><span>Services</span><span data-out="svc"></span></div><div><span>With</span><span data-out="sty"></span></div><div><span>When</span><span><span data-out="date"></span> · <span data-out="time"></span></span></div><div><span>Estimated total</span><span data-out="total"></span></div></div>
+      <p class="k-err"></p><div class="k-nav2"><button class="btn ghost k-back" type="button">Back</button><button class="btn" type="submit">Book it</button></div>
+    </fieldset>
+    <div class="k-done">
+      <div class="k-check"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <h3>See you soon, <span data-out="name"></span>.</h3><p class="muted">We'll text a reminder to <b data-out="phone"></b> the day before.</p><span class="k-ref" data-out="ref"></span>
+      <div class="k-sum"><div><span>Services</span><span data-out="svc"></span></div><div><span>With</span><span data-out="sty"></span></div><div><span>Day</span><span data-out="date"></span></div><div><span>Time</span><span data-out="time"></span></div><div><span>Estimated total</span><span data-out="total"></span></div></div>
+      <div class="k-acts"><button class="btn" data-ics="Lumen: {svc}" data-mins="90" data-loc="8130 Lakewood Main St, Suite 104">Add to calendar</button><button class="btn ghost" data-reset>Book another</button></div>
+    </div>
+  </form>
+</div></dialog>
+
+<dialog class="k-dlg" id="join"><div class="dh"><h3>Join <span id="planName">Radiant</span></h3><button class="k-x" data-close aria-label="Close">×</button></div><div class="db">
+  <form class="k-simple k-f" data-ref="MEM" novalidate>
+    <input type="hidden" name="plan" id="planIn" value="Radiant">
+    <div class="row"><label class="fl">Name<input name="mname" required autocomplete="name"></label><label class="fl">Email<input name="memail" type="email" required autocomplete="email"></label></div>
+    <label class="fl">Start month<select name="mstart"><option>This month</option><option>Next month</option></select></label>
+    <p class="muted" style="font-size:14px">Cancel anytime with 30 days' notice. Demo only: no card is taken.</p>
+    <p class="k-err"></p><button class="btn block" type="submit">Start membership</button>
+  </form>
+  <div class="k-done"><div class="k-check"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><h3>Welcome to <span data-out="plan"></span>.</h3><p class="muted">Your member perks start <b data-out="mstart"></b>. Book your first included service any time.</p><span class="k-ref" data-out="ref"></span><div class="k-acts" style="margin-top:20px"><button class="btn" data-close>Done</button></div></div>
+</div></dialog>
+
+<dialog class="k-dlg" id="gift"><div class="dh"><h3>Lumen gift card</h3><button class="k-x" data-close aria-label="Close">×</button></div><div class="db">
+  <form class="k-simple k-f" data-ref="GIFT" novalidate>
+    <label class="fl">Amount<select name="gamt"><option>$50</option><option selected>$100</option><option>$150</option><option>$250</option></select></label>
+    <div class="row"><label class="fl">Recipient<input name="gto" required></label><label class="fl">Their email<input name="gmail" type="email" required></label></div>
+    <label class="fl">Message<textarea name="gmsg" placeholder="Treat yourself!"></textarea></label>
+    <p class="k-err"></p><button class="btn block" type="submit">Send gift card (demo)</button>
+  </form>
+  <div class="k-done"><div class="k-check"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><h3>Gift sent.</h3><p class="muted"><b data-out="gto"></b> would get a <b data-out="gamt"></b> card at <b data-out="gmail"></b>. Nothing was charged.</p><span class="k-ref" data-out="ref"></span><div class="k-acts" style="margin-top:20px"><button class="btn" data-close>Done</button></div></div>
+</div></dialog>
+
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+window.K=window.K||{};K.hooks=K.hooks||{};
+const pickedSvcs=f=>[...f.querySelectorAll('[name=svc]:checked')];
+K.hooks['salon:extra']=f=>{const s=pickedSvcs(f);const t=s.reduce((a,x)=>a+ +x.dataset.p,0),m=s.reduce((a,x)=>a+ +x.dataset.m,0);return{total:t?'$'+t:'—',mins:m?(m>=60?Math.floor(m/60)+' hr '+(m%60?m%60+' min':''):m+' min'):'—'};};
+K.hooks['open:book']=(btn,dlg)=>{const f=dlg.querySelector('form');if(btn.dataset.svc){const c=f.querySelector(`[name=svc][value=${btn.dataset.svc}]`);if(c&&!c.checked){c.checked=true;c.dispatchEvent(new Event('change',{bubbles:true}));}}
+  if(btn.dataset.sty){const r=f.querySelector(`[name=sty][value=${btn.dataset.sty}]`);if(r)r.checked=true;}};
+K.hooks['open:join']=(btn)=>{const p=btn.dataset.plan||'Radiant';document.getElementById('planName').textContent=p;const i=document.getElementById('planIn');i.value=p;i.dataset.label=p;};
+</script>
+<script src="../kit/kit.js"></script>
+</body>
+</html>

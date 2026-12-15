@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gloss Lab Detailing · Mobile detailing & ceramic coating</title>
+<meta name="description" content="Sample auto detailing website by SereCloud: live package pricing, add-ons, mobile booking and memberships.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../kit/kit.css">
+<style>
+:root{--bg:#0b0d10;--bg2:#13171c;--ink:#f2f4f7;--muted:#98a2b3;--acc:#38e0c4;--acc-ink:#03231d;--card:#13171c;--line:rgba(255,255,255,.1);--r:16px;--fh:'Space Grotesk',Inter,sans-serif;--fb:Inter,system-ui,sans-serif;--shadow:0 30px 60px -24px rgba(0,0,0,.8)}
+h1,h2,h3{font-weight:700;letter-spacing:-.03em}
+.k-foot{background:#06080a;color:#98a2b3}
+.k-foot h4,.k-foot .k-brand{color:#fff}
+.hero{position:relative;min-height:min(90vh,800px);display:grid;align-items:center;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(800px 500px at 15% 60%,rgba(11,13,16,.92),transparent),linear-gradient(0deg,#0b0d10,transparent 40%)}
+.hero .w{position:relative;z-index:2;width:100%}
+.hero h1{font-size:clamp(46px,7.4vw,100px);line-height:.95;max-width:11ch;margin:16px 0 22px}
+.hero h1 span{background:linear-gradient(90deg,#38e0c4,#7aa8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.chips span{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:600;font-size:14px;background:rgba(255,255,255,.04)}
+.veh{display:inline-flex;background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:5px;gap:4px;margin-bottom:34px}
+.veh .k-choice>span{border:0;border-radius:999px;padding:10px 20px;font-weight:700;background:transparent}
+.veh .k-choice input:checked+span{background:var(--acc);color:var(--acc-ink);box-shadow:none}
+.pk{display:grid;gap:18px}
+@media(min-width:960px){.pk{grid-template-columns:repeat(3,1fr)}}
+.pk .card{display:flex;flex-direction:column;gap:12px;position:relative;transition:transform .3s var(--ease),border-color .3s}
+.pk .card:hover{transform:translateY(-6px);border-color:rgba(56,224,196,.5)}
+.pk .card.best{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc),0 30px 60px -30px rgba(56,224,196,.35)}
+.pk .best::before{content:"Most booked";position:absolute;top:-12px;right:20px;background:var(--acc);color:var(--acc-ink);font-weight:800;font-size:12px;padding:5px 10px;border-radius:999px}
+.pk .price{font:700 52px/1 var(--fh)}
+.pk ul{list-style:none;display:grid;gap:8px;color:var(--muted);flex:1}
+.pk li::before{content:"✓ ";color:var(--acc);font-weight:800}
+.addons{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.addons .k-choice>span{display:flex;justify-content:space-between;gap:12px;align-items:center}
+.builder{display:grid;gap:30px}
+@media(min-width:960px){.builder{grid-template-columns:1.4fr 1fr}}
+.tot{position:sticky;top:96px;background:linear-gradient(160deg,#13171c,#0f1a1a);border:1px solid var(--line);border-radius:20px;padding:28px}
+.tot output{font:700 56px/1 var(--fh);color:var(--acc)}
+.mem .card{display:grid;gap:10px}
+.mem .price{font:700 40px/1 var(--fh)}
+</style>
+</head>
+<body>
+<header class="k-nav"><div class="w">
+  <a class="k-brand" href="#top" style="font-weight:700"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><defs><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38e0c4"/><stop offset="1" stop-color="#7aa8ff"/></linearGradient></defs><path d="M15 2l11 6.5v13L15 28 4 21.5v-13z" fill="url(#gl)"/><path d="M10 15.5l3.5 3.5 7-7.5" fill="none" stroke="#03231d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Gloss Lab</a>
+  <nav class="k-links" aria-label="Main"><a href="#packages">Packages</a><a href="#build">Build & price</a><a href="#results">Results</a><a href="#club">Wash club</a><a href="#faq">FAQ</a><a class="btn sm" href="#build">Book a detail</a></nav>
+  <button class="k-burger" aria-label="Menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <img src="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&w=2000&q=70" alt="Foam wash on a dark sports car">
+  <div class="w">
+    <span class="eyebrow">Mobile detailing · Sarasota & Manatee</span>
+    <h1>Showroom shine, <span>in your driveway.</span></h1>
+    <p class="lede">Hand washes, deep interiors and ceramic coatings. We bring the water and power. You see the price before you book.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:30px"><a class="btn" href="#build">Build your detail</a><a class="btn ghost" href="#packages">See packages</a></div>
+    <div class="chips"><span>⚡ Booked in 60 seconds</span><span>💧 Water & power included</span><span>🛡️ Fully insured</span></div>
+  </div>
+</section>
+
+<section class="sec" id="packages"><div class="w">
+  <div class="head"><div><span class="eyebrow">Packages</span><h2 class="h2">Pick your level of clean.</h2></div></div>
+  <div class="veh" role="radiogroup" aria-label="Vehicle size">
+    <label class="k-choice"><input type="radio" name="vsize" value="1" data-label="Sedan / coupe" checked><span>Sedan</span></label>
+    <label class="k-choice"><input type="radio" name="vsize" value="1.2" data-label="SUV / crossover"><span>SUV</span></label>
+    <label class="k-choice"><input type="radio" name="vsize" value="1.35" data-label="Truck / 3-row"><span>Truck / 3-row</span></label>
+  </div>
+  <div class="pk">
+    <div class="card k-rv"><b>Express</b><div class="price" data-base="89">$89</div><p class="muted">Quick refresh, 1.5 hrs</p><ul><li>Foam hand wash & dry</li><li>Wheels, tires & dressing</li><li>Interior vacuum & wipe-down</li><li>Streak-free glass</li></ul><button class="btn ghost block" data-pkg="express">Choose Express</button></div>
+    <div class="card best k-rv"><b>Full detail</b><div class="price" data-base="199">$199</div><p class="muted">Inside and out, 3.5 hrs</p><ul><li>Everything in Express</li><li>Clay bar & sealant (6 months)</li><li>Shampoo seats & carpets</li><li>Leather clean & condition</li><li>Door jambs & vents</li></ul><button class="btn block" data-pkg="full">Choose Full detail</button></div>
+    <div class="card k-rv"><b>Ceramic coating</b><div class="price" data-base="749">$749</div><p class="muted">Paint correction + 3-year coating</p><ul><li>Everything in Full detail</li><li>One-step paint correction</li><li>3-year ceramic coating</li><li>Wheels & glass coated</li></ul><button class="btn ghost block" data-pkg="ceramic">Choose Ceramic</button></div>
+  </div>
+</div></section>
+
+<section class="sec alt" id="build"><div class="w">
+  <div class="head"><div><span class="eyebrow">Build & book</span><h2 class="h2">Your detail, priced live.</h2></div><p class="lede" style="max-width:40ch">Pick a package and add-ons, then choose a time. The price you see is the price you pay.</p></div>
+  <form class="k-wiz k-f" data-wiz="det" data-ref="GL" novalidate>
+    <fieldset class="k-step" data-title="Build">
+      <div class="builder">
+        <div class="grid" style="gap:22px">
+          <div><b>Vehicle</b><div class="grid" style="gap:10px;margin-top:8px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))">
+            <label class="k-choice"><input type="radio" name="car" value="1" data-label="Sedan / coupe" required checked><span><b>Sedan / coupe</b><small>Base price</small></span></label>
+            <label class="k-choice"><input type="radio" name="car" value="1.2" data-label="SUV / crossover"><span><b>SUV / crossover</b><small>+20%</small></span></label>
+            <label class="k-choice"><input type="radio" name="car" value="1.35" data-label="Truck / 3-row"><span><b>Truck / 3-row</b><small>+35%</small></span></label></div></div>
+          <div><b>Package</b><div class="grid" style="gap:10px;margin-top:8px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))">
+            <label class="k-choice"><input type="radio" name="pkg" value="express" data-p="89" data-h="1.5" data-label="Express" required><span><b>Express</b><small>from $89</small></span></label>
+            <label class="k-choice"><input type="radio" name="pkg" value="full" data-p="199" data-h="3.5" data-label="Full detail" checked><span><b>Full detail</b><small>from $199</small></span></label>
+            <label class="k-choice"><input type="radio" name="pkg" value="ceramic" data-p="749" data-h="8" data-label="Ceramic coating"><span><b>Ceramic coating</b><small>from $749</small></span></label></div></div>
+          <div><b>Add-ons</b><div class="addons" style="margin-top:8px">
+            <label class="k-choice"><input type="checkbox" name="add" data-p="45" data-label="Pet hair removal"><span><b>Pet hair removal</b><small>+$45</small></span></label>
+            <label class="k-choice"><input type="checkbox" name="add" data-p="60" data-label="Headlight restoration"><span><b>Headlight restoration</b><small>+$60</small></span></label>
+            <label class="k-choice"><input type="checkbox" name="add" data-p="35" data-label="Engine bay clean"><span><b>Engine bay clean</b><small>+$35</small></span></label>
+            <label class="k-choice"><input type="checkbox" name="add" data-p="40" data-label="Odor treatment"><span><b>Odor treatment</b><small>+$40</small></span></label>
+          </div></div>
+          <div><b>Where</b><div class="grid g2" style="gap:10px;margin-top:8px">
+            <label class="k-choice"><input type="radio" name="where" value="mobile" data-label="We come to you" checked required><span><b>We come to you</b><small>Home or office, free within 15 miles</small></span></label>
+            <label class="k-choice"><input type="radio" name="where" value="shop" data-label="Drop off at the studio"><span><b>Drop off at our studio</b><small>Save $10, lounge with Wi-Fi</small></span></label></div></div>
+        </div>
+        <aside class="tot"><span class="muted" style="font-weight:700">Your price</span><br><output data-out="price">$199</output><p class="muted" style="margin:6px 0 18px">About <b data-out="hrs" style="color:var(--ink)"></b> · <span data-out="car"></span></p><div class="k-sum" style="background:rgba(255,255,255,.04)"><div><span>Package</span><span data-out="pkg"></span></div><div><span>Add-ons</span><span data-out="add"></span></div><div><span>Location</span><span data-out="where"></span></div></div><button class="btn block k-next" type="button" style="margin-top:18px">Pick a time →</button></aside>
+      </div>
+    </fieldset>
+    <fieldset class="k-step" data-title="Time">
+      <legend>When works for you?</legend>
+      <div class="k-days" data-name="date" data-count="14" data-start="1" data-closed="0"></div>
+      <div class="k-times" data-name="time" data-for="date" data-slots="08:00-15:00" data-slots6="08:00-12:00" data-step="60" data-busy=".4"></div>
+      <p class="k-err"></p><div class="k-nav2"><button class="btn ghost k-back" type="button">Back</button><button class="btn k-next" type="button">Continue</button></div>
+    </fieldset>
+    <fieldset class="k-step" data-title="Details">
+      <legend>Last bit</legend>
+      <div class="row"><label class="fl">Name<input name="name" required autocomplete="name"></label><label class="fl">Mobile<input name="phone" type="tel" required pattern=".*(\d\D*){7,}" autocomplete="tel"></label></div>
+      <div class="row"><label class="fl">Vehicle (year, make, model)<input name="model" required placeholder="2021 Toyota RAV4"></label><label class="fl">Service address<input name="addr" required autocomplete="street-address"></label></div>
+      <div class="k-sum"><div><span>Detail</span><span data-out="pkg"></span></div><div><span>When</span><span><span data-out="date"></span> · <span data-out="time"></span></span></div><div><span>Total</span><span data-out="price"></span></div></div>
+      <p class="k-err"></p><div class="k-nav2"><button class="btn ghost k-back" type="button">Back</button><button class="btn" type="submit">Confirm booking</button></div>
+    </fieldset>
+    <div class="k-done card" style="max-width:640px;margin:0 auto">
+      <div class="k-check"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <h3>Booked. Your <span data-out="model"></span> is in good hands.</h3><p class="muted">Your detailer texts <b data-out="phone"></b> when they're on the way. Pay after the job, when you're happy.</p><span class="k-ref" data-out="ref"></span>
+      <div class="k-sum"><div><span>Detail</span><span data-out="pkg"></span></div><div><span>Add-ons</span><span data-out="add"></span></div><div><span>Day</span><span data-out="date"></span></div><div><span>Arrival</span><span data-out="time"></span></div><div><span>Where</span><span data-out="addr"></span></div><div><span>Total</span><span data-out="price"></span></div></div>
+      <div class="k-acts"><button class="btn" data-ics="Gloss Lab: {pkg}" data-mins="210">Add to calendar</button><button class="btn ghost" data-reset>Book another car</button></div>
+    </div>
+  </form>
+</div></section>
+
+<section class="sec" id="results"><div class="w split">
+  <div class="k-ba k-rv"><img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=1400&q=70" alt="Before: car mid-wash" style="filter:brightness(.7) saturate(.6)"><img class="a" src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=1400&q=70" alt="After: finished shine"><span class="lbl" style="left:14px">BEFORE</span><span class="lbl" style="right:14px">AFTER</span><span class="knob">⇆</span><input type="range" min="0" max="100" value="50" aria-label="Compare before and after"></div>
+  <div class="k-rv"><span class="eyebrow">Results</span><h2 class="h2">Drag it. That's one Full detail.</h2><p class="lede">Every job ends with a walk-around. If you spot something we missed, we fix it on the spot.</p>
+    <div class="grid g3" style="margin-top:30px"><div class="stat"><b data-count-to="2400" data-suf="+">0</b><span>cars detailed</span></div><div class="stat"><b data-count-to="4.9" data-dec="1">0</b><span>average rating</span></div><div class="stat"><b data-count-to="60" data-suf="s">0</b><span>to book</span></div></div></div>
+</div></section>
+
+<section class="sec alt"><div class="w">
+  <div class="head"><div><span class="eyebrow">Gallery</span><h2 class="h2">Fresh off the towel</h2></div><p class="muted">Tap to enlarge.</p></div>
+  <div class="k-gal">
+    <button><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=70" data-big="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=75" alt="Ceramic-coated sedan" loading="lazy"></button>
+    <button><img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=600&q=70" data-big="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1600&q=75" alt="Muscle car after paint correction" loading="lazy"></button>
+    <button><img src="https://images.unsplash.com/photo-1601362840469-51e4d8d58785?auto=format&fit=crop&w=600&q=70" data-big="https://images.unsplash.com/photo-1601362840469-51e4d8d58785?auto=format&fit=crop&w=1600&q=75" alt="Executive sedan full detail" loading="lazy"></button>
+    <button><img src="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&w=600&q=70" data-big="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&w=1600&q=75" alt="Foam cannon pre-wash" loading="lazy"></button>
+  </div>
+</div></section>
+
+<section class="sec" id="club"><div class="w">
+  <div class="head"><div><span class="eyebrow">Wash club</span><h2 class="h2">Always clean. One monthly price.</h2></div></div>
+  <div class="grid g3 mem">
+    <div class="card k-rv"><b>Monthly wash</b><div class="price">$69<small style="font-size:16px">/mo</small></div><p class="muted">One Express detail every month at your home.</p><button class="btn ghost" data-open="#join" data-plan="Monthly wash">Join</button></div>
+    <div class="card k-rv" style="border-color:var(--acc)"><b>Bi-weekly <span class="tag">Best value</span></b><div class="price">$119<small style="font-size:16px">/mo</small></div><p class="muted">Two Express details a month plus 15% off add-ons.</p><button class="btn" data-open="#join" data-plan="Bi-weekly">Join</button></div>
+    <div class="card k-rv"><b>Coating care</b><div class="price">$89<small style="font-size:16px">/mo</small></div><p class="muted">Monthly maintenance wash that keeps a ceramic coating under warranty.</p><button class="btn ghost" data-open="#join" data-plan="Coating care">Join</button></div>
+  </div>
+</div></section>
+
+<section class="sec alt" id="faq"><div class="w split" style="align-items:start">
+  <div><span class="eyebrow">FAQ</span><h2 class="h2">Good questions.</h2>
+    <p class="lede">Do we come to your area?</p>
+    <form class="k-f" data-zips="34201,34202,34203,34205,34207,34208,34209,34210,34211,34212,34221,34231,34232,34233,34234,34235,34236,34237,34238,34239,34240,34241,34242,34243" data-yes="Mobile service is free." style="grid-template-columns:1fr auto;align-items:end;margin-top:14px;max-width:420px" novalidate><label class="fl">ZIP code<input inputmode="numeric" maxlength="5" placeholder="34236"></label><button class="btn">Check</button></form><p class="k-zipout" aria-live="polite" style="margin-top:12px;min-height:26px"></p></div>
+  <div class="k-acc">
+    <details open><summary>Do you need water or power?</summary><p>No. Our van carries 100 gallons of water and a quiet generator.</p></details>
+    <details><summary>What if it rains?</summary><p>We'll text the night before to reschedule for free, or work under your garage or carport.</p></details>
+    <details><summary>How long does ceramic coating last?</summary><p>Ours carries a 3-year warranty with a maintenance wash every few months.</p></details>
+    <details><summary>When do I pay?</summary><p>After the job, once you've done the walk-around with us. Card, Apple Pay or cash.</p></details>
+  </div>
+</div></section>
+</main>
+
+<footer class="k-foot"><div class="w">
+  <div class="grid g4">
+    <div><span class="k-brand">Gloss Lab</span><p style="margin-top:12px">Mobile detailing and ceramic coatings on the Suncoast.</p></div>
+    <div><h4>Book</h4><a href="#build">Build & price</a><a href="#packages">Packages</a><a href="#club">Wash club</a></div>
+    <div><h4>Contact</h4><a href="tel:+19415550133">(941) 555-0133</a><a href="mailto:book@glosslab.example">book@glosslab.example</a><span style="display:block;padding:4px 0" data-hours='{"0":"closed","1":"8-17","2":"8-17","3":"8-17","4":"8-17","5":"8-17","6":"8-13"}'></span></div>
+    <div><h4>Deals</h4><p>Rainy-day discounts and member openings.</p><form class="k-sub" novalidate><input type="email" required placeholder="you@email.com" aria-label="Email"><button class="btn sm">Join</button></form></div>
+  </div>
+  <div class="base"><span>© <span id="y"></span> Gloss Lab Detailing (sample business)</span><span>Website by <a href="/" style="display:inline;color:#fff" target="_top">SereCloud</a></span></div>
+</div></footer>
+
+<dialog class="k-dlg" id="join"><div class="dh"><h3>Join the wash club</h3><button class="k-x" data-close aria-label="Close">×</button></div><div class="db">
+  <form class="k-simple k-f" data-ref="CLUB" novalidate>
+    <label class="fl">Plan<select name="plan" id="plan"><option>Monthly wash</option><option>Bi-weekly</option><option>Coating care</option></select></label>
+    <div class="row"><label class="fl">Name<input name="cname" required autocomplete="name"></label><label class="fl">Email<input name="cemail" type="email" required autocomplete="email"></label></div>
+    <label class="fl">Vehicle<input name="cveh" required placeholder="2022 Tesla Model Y"></label>
+    <p class="muted" style="font-size:14px">Cancel anytime. Demo only: no card is taken.</p><p class="k-err"></p><button class="btn block" type="submit">Join the club</button>
+  </form>
+  <div class="k-done"><div class="k-check"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><h3>You're in.</h3><p class="muted"><b data-out="plan"></b> for your <b data-out="cveh"></b>. We'd text you to pick your first date.</p><span class="k-ref" data-out="ref"></span><div class="k-acts" style="margin-top:20px"><button class="btn" data-close>Done</button></div></div>
+</div></dialog>
+
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+window.K=window.K||{};K.hooks=K.hooks||{};
+K.hooks['det:extra']=f=>{const car=+f.querySelector('[name=car]:checked').value;const pk=f.querySelector('[name=pkg]:checked');const adds=[...f.querySelectorAll('[name=add]:checked')];const shop=f.querySelector('[name=where]:checked').value==='shop';
+  const p=Math.round(+pk.dataset.p*car)+adds.reduce((a,x)=>a+ +x.dataset.p,0)-(shop?10:0);const h=+pk.dataset.h+adds.length*.5;return{price:'$'+p,hrs:(h%1?h:h.toFixed(0))+' hrs'};};
+K.hooks['open:join']=(b)=>{document.getElementById('plan').value=b.dataset.plan;};
+document.querySelectorAll('[name=vsize]').forEach(r=>r.addEventListener('change',()=>{const m=+r.value;document.querySelectorAll('[data-base]').forEach(p=>{p.textContent='$'+Math.round(+p.dataset.base*m);});const c=document.querySelector(`[name=car][value="${r.value}"]`);if(c){c.checked=true;c.dispatchEvent(new Event('change',{bubbles:true}));}}));
+document.querySelectorAll('[data-pkg]').forEach(b=>b.addEventListener('click',()=>{const r=document.querySelector(`[name=pkg][value=${b.dataset.pkg}]`);r.checked=true;r.dispatchEvent(new Event('change',{bubbles:true}));document.getElementById('build').scrollIntoView();K.toast(r.dataset.label+' selected');}));
+</script>
+<script src="../kit/kit.js"></script>
+</body>
+</html>

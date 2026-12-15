@@ -16,10 +16,34 @@
 <body>
 <a href="#main" class="skip" style="position:absolute;left:-999px;top:8px;background:#0e0e12;color:#fff;padding:10px 14px;border-radius:8px;z-index:99" onfocus="this.style.left='8px'" onblur="this.style.left='-999px'">Skip to content</a>
 <header class="site" data-root=""><div class="nav">
-  <a class="logo" href="" aria-label="SereCloud home"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#0e0e12"/><path d="M19 44a9 9 0 0 1 1.2-17.9A12.5 12.5 0 0 1 44.4 23a10.5 10.5 0 0 1 .6 21z" fill="#ff4d2e"/><path d="M27 37.5c2.4 2.2 7.6 2.2 10 0" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/><path d="M48 9l1.6 4.4L54 15l-4.4 1.6L48 21l-1.6-4.4L42 15l4.4-1.6z" fill="#ffd84a"/></svg>SereCloud</a>
+  <a class="logo" href="" aria-label="SereCloud home"><img src="/assets/logo-mark.svg" width="34" height="34" alt="" style="border-radius:8px">SereCloud</a>
   <button class="menuBtn" aria-label="Menu" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   <nav><a class="t" href="designs/">Designs</a><a class="t" href="process/">How it works</a><a class="t" href="pricing/">Pricing</a><a class="t" href="guides/">Guides</a><a class="t" href="faq/">FAQ</a><a class="t" href="about/">About</a><a class="btn" href="start/">Claim my free preview</a></nav>
 </div></header>
+<style>
+.hero{padding:70px 0 70px;position:relative;overflow:clip}
+.hero .wrap{display:grid;gap:48px;align-items:center}
+@media(min-width:1000px){.hero .wrap{grid-template-columns:1fr 1.05fr}}
+.pill{display:inline-flex;gap:8px;align-items:center;background:var(--warm);border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px;margin-bottom:22px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--hot);box-shadow:0 0 0 0 rgba(255,77,46,.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(255,77,46,0)}100%{box-shadow:0 0 0 0 rgba(255,77,46,0)}}
+.hero h1{font-size:clamp(44px,6.4vw,80px);margin-bottom:22px;max-width:13ch}
+.hero h1 em{font-style:normal;color:var(--hot)}
+.hero .lead{max-width:520px;margin-bottom:30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.cta small{color:var(--soft);font-size:14px;width:100%;margin-top:4px}
+.stack{position:relative;height:520px}
+.stack .m{position:absolute;width:74%;border-radius:16px;overflow:hidden;box-shadow:0 34px 70px -28px rgba(14,14,18,.5);border:1px solid rgba(0,0,0,.08);background:#fff;transition:translate .4s var(--ease)}
+.stack .m1{left:0;top:30px;rotate:-5deg;animation:bob 7s ease-in-out infinite}
+.stack .m2{right:0;top:0;rotate:4deg;z-index:2;animation:bob 8s ease-in-out infinite reverse}
+.stack .m3{left:13%;bottom:0;rotate:-1deg;z-index:3;animation:bob 9s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-12px)}}
+.stack .chip{position:absolute;z-index:4;background:#fff;border-radius:14px;padding:10px 14px;font-weight:700;font-size:14px;box-shadow:0 18px 40px -18px rgba(14,14,18,.45);display:flex;gap:8px;align-items:center}
+.stack .chip b{color:var(--hot)}
+@media(max-width:600px){.stack{height:440px}.stack .m{width:88%}.stack .chip{display:none}}
+.hero .blob{background:#ffb4a3;top:-120px;right:-140px}
+.hero .blob.b2{background:#a9c1ff;left:-200px;top:200px;animation-delay:-6s}
+</style>
 <main id="main">
 <section class="hero"><span class="blob"></span><span class="blob b2"></span><div class="wrap">
   <div>
@@ -54,7 +78,7 @@
         <div style="background:#fff;border-radius:12px;padding:12px;box-shadow:0 10px 24px -12px rgba(0,0,0,.25);font-size:11px;color:#0f2a17"><b>Quick quote</b><div style="height:8px;background:#e5efe7;border-radius:4px;margin:8px 0"></div><div style="height:8px;background:#e5efe7;border-radius:4px;width:70%"></div><div style="margin-top:10px;background:#0f2a17;color:#fff;border-radius:6px;text-align:center;padding:6px">Send</div></div>
       </div>
     </div>
-    <div class="chip" style="left:2%;top:-22px" data-par="-40"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ff4d2e" stroke-width="2.4" stroke-linecap="round"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Click-to-call on every page</div>
+    <div class="chip" style="left:-3%;top:150px" data-par="-40"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ff4d2e" stroke-width="2.4" stroke-linecap="round"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Click-to-call on every page</div>
     <div class="chip" style="right:2%;bottom:-26px" data-par="36"><b>$0</b> until you say yes</div>
   </div>
 </div></section>
@@ -110,6 +134,20 @@
 .tabs button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
 .show{border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 80px -40px rgba(14,14,18,.45);transition:transform .3s var(--ease)}
 .demo{display:none;min-height:520px}
+.show{position:relative}
+.dx{font:700 14px Inter;border:0;border-radius:8px;padding:12px 18px;cursor:pointer;transition:transform .2s,opacity .2s}
+.dx:hover{transform:translateY(-2px)}.dx:disabled{opacity:.4;cursor:not-allowed;transform:none}
+.addx{border:0;border-radius:999px;width:30px;height:30px;font:800 18px/1 Inter;cursor:pointer;margin-left:10px;background:#1b1410;color:#f6e9d7}
+.okx{position:absolute;inset:42px 0 0 0;z-index:5;display:none;place-items:center;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);color:#0e0e12;text-align:center;padding:30px}
+.okx.on{display:grid;animation:swap .5s var(--ease)}
+.okx .ck{width:76px;height:76px;border-radius:50%;background:var(--hot);display:grid;place-items:center;margin:0 auto 16px;animation:okpop .6s var(--ease)}
+.okx .ck svg{width:38px;height:38px;stroke:#fff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:40;stroke-dashoffset:40;animation:okdraw .5s .25s forwards}
+@keyframes okpop{0%{transform:scale(.4);opacity:0}70%{transform:scale(1.08)}}@keyframes okdraw{to{stroke-dashoffset:0}}
+.okx h4{font:800 30px/1.1 "Inter Tight";margin-bottom:6px}
+.okx .rows{display:grid;gap:6px;margin:18px auto;max-width:340px;background:var(--warm);border-radius:14px;padding:14px 16px;text-align:left;font-size:15px}
+.okx .rows div{display:flex;justify-content:space-between;gap:12px}.okx .rows span:first-child{color:var(--soft)}.okx .rows span:last-child{font-weight:700}
+.okx code{display:inline-block;font:800 13px ui-monospace,monospace;letter-spacing:.12em;border:1px dashed var(--line);border-radius:8px;padding:7px 10px;margin-top:6px}
+.okx .acts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
 .demo.on{display:block;animation:swap .6s var(--ease)}
 @keyframes swap{from{opacity:0;transform:translateY(16px) scale(.985)}to{opacity:1;transform:none}}
 .note{margin-top:14px;color:var(--soft);font-size:14px}
@@ -135,10 +173,11 @@
       <div class="top">
         <div><div style="letter-spacing:.25em;font-size:13px;color:#d9a35b;font-weight:700">ITALIAN · SINCE THE FIRST DOUGH</div><h3 style="margin:14px 0">Bella <i>Notte</i></h3><p style="opacity:.85;max-width:440px">Handmade pasta, wood-fired pizza and a wine list worth the drive. Book a table in two taps.</p><span class="rbtn">Reserve a table</span></div>
         <div class="menu"><b>Tonight's menu</b>
-          <div class="it"><span>Cacio e pepe</span><span>$18</span></div>
-          <div class="it"><span>Margherita, wood-fired</span><span>$16</span></div>
-          <div class="it"><span>Short rib pappardelle</span><span>$26</span></div>
-          <div class="it"><span>Tiramisù della casa</span><span>$10</span></div>
+          <div class="it"><span>Cacio e pepe</span><span>$18<button class="addx" data-r="Cacio e pepe" data-p="18" aria-label="Add Cacio e pepe">+</button></span></div>
+          <div class="it"><span>Margherita, wood-fired</span><span>$16<button class="addx" data-r="Margherita, wood-fired" data-p="16" aria-label="Add Margherita, wood-fired">+</button></span></div>
+          <div class="it"><span>Short rib pappardelle</span><span>$26<button class="addx" data-r="Short rib pappardelle" data-p="26" aria-label="Add Short rib pappardelle">+</button></span></div>
+          <div class="it"><span>Tiramisù della casa</span><span>$10<button class="addx" data-r="Tiramisù della casa" data-p="10" aria-label="Add Tiramisù della casa">+</button></span></div>
+          <button class="dx" id="rGo" disabled style="width:100%;margin-top:16px;background:#1b1410;color:#f6e9d7">Tap + to start an order</button>
         </div>
       </div>
     </div>
@@ -153,12 +192,12 @@
 .db_ .slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
 .db_ .slots button{font:600 15px "Plus Jakarta Sans";background:transparent;color:#fff;border:1px solid #333;border-radius:8px;padding:10px;min-height:44px;cursor:pointer}
 .db_ .slots button[aria-pressed=true]{border-color:#e7ff3a;color:#0c0c0c;background:#e7ff3a}
-.db_ .go{display:block;text-align:center;background:#fff;color:#000;border-radius:8px;padding:13px;font-weight:800}
+.db_ .go{display:block;text-align:center;background:#fff;color:#000;border-radius:8px;padding:13px;font-weight:800;font-size:15px}
 </style>
     <div class="demo db_" data-d="1">
       <div class="top">
         <div><div style="font:20px 'Bebas Neue';letter-spacing:.12em;color:#e7ff3a">FADE LAB · BARBERSHOP</div><h3>SHARP <span>EVERY</span><br>TIME.</h3><p style="color:#bbb;max-width:420px;margin-top:12px">Skin fades, beard work, hot-towel shaves. Walk in or grab a chair online.</p></div>
-        <div class="card"><b>Book a cut · Saturday</b><div class="slots" id="slots"></div><span class="go" id="slotGo">Book 11:15 with Marcus</span><p style="color:#888;font-size:13px;margin-top:10px">Try it: tap a time.</p></div>
+        <div class="card"><b>Book a cut · Saturday</b><div class="slots" id="slots"></div><button class="go dx" id="slotGo" style="width:100%">Book 11:15 with Marcus</button><p style="color:#888;font-size:13px;margin-top:10px">Try it: tap a time.</p></div>
       </div>
     </div>
 
@@ -176,7 +215,7 @@
 </style>
     <div class="demo dl_" data-d="2">
       <div class="top">
-        <div><div style="font-weight:800;letter-spacing:.1em;color:#1d7a3a;font-size:14px">GREENEDGE LAWN CO.</div><h3 style="margin:12px 0">The best lawn on the block, every week.</h3><p style="color:#365a40;max-width:430px">Mowing, edging, mulch and seasonal cleanups. Drag the slider to see the difference a season makes.</p><span class="btn" style="background:#1d7a3a;margin-top:18px">Get a free quote</span></div>
+        <div><div style="font-weight:800;letter-spacing:.1em;color:#1d7a3a;font-size:14px">GREENEDGE LAWN CO.</div><h3 style="margin:12px 0">The best lawn on the block, every week.</h3><p style="color:#365a40;max-width:430px">Mowing, edging, mulch and seasonal cleanups. Drag the slider to see the difference a season makes.</p><div style="display:flex;gap:8px;margin-top:20px;flex-wrap:wrap"><input id="lwZip" inputmode="numeric" maxlength="5" placeholder="Your ZIP" aria-label="ZIP code" style="font:16px Inter;padding:11px 14px;border-radius:8px;border:1px solid #b9d9c0;width:130px"><button class="dx" id="lwGo" style="background:#1d7a3a;color:#fff">Get my free quote</button></div></div>
         <div class="ba" aria-label="Before and after lawn comparison">
           <svg class="side" viewBox="0 0 400 300" preserveAspectRatio="none"><rect width="400" height="300" fill="#b8a66a"/><g fill="#9c8a4e"><circle cx="60" cy="200" r="30"/><circle cx="210" cy="240" r="40"/><circle cx="320" cy="180" r="34"/></g><g stroke="#7a6a36" stroke-width="3"><path d="M40 120l10-30M130 150l8-26M250 110l12-28M350 140l6-30"/></g></svg>
           <svg class="side after" id="after" viewBox="0 0 400 300" preserveAspectRatio="none"><rect width="400" height="300" fill="#3fa356"/><g stroke="#55bf6c" stroke-width="16"><path d="M0 30H400M0 90H400M0 150H400M0 210H400M0 270H400"/></g></svg>
@@ -193,7 +232,7 @@
 .dd_ h3 span{color:#d4af37}
 .dd_ .pk{display:grid;gap:14px;margin-top:30px}
 @media(min-width:760px){.dd_ .pk{grid-template-columns:repeat(3,1fr)}}
-.dd_ .p{border:1px solid #2a2f3a;border-radius:14px;padding:22px;background:rgba(255,255,255,.03)}
+.dd_ .p{border:1px solid #2a2f3a;border-radius:14px;padding:22px;background:rgba(255,255,255,.03);cursor:pointer;transition:border-color .2s,transform .2s}.dd_ .p:hover{transform:translateY(-3px)}
 .dd_ .p.hot{border-color:#d4af37;box-shadow:0 0 0 1px #d4af37}
 .dd_ .p b{font:700 22px Oswald;text-transform:uppercase;letter-spacing:.04em}
 .dd_ .p .pr{font:700 34px Oswald;color:#d4af37;margin:8px 0}
@@ -204,10 +243,11 @@
         <div style="letter-spacing:.25em;font-size:13px;color:#d4af37;font-weight:700">GLEAM MOBILE DETAILING</div>
         <h3 style="margin:12px 0">Showroom finish. <span>We come to you.</span></h3>
         <div class="pk">
-          <div class="p"><b>Express</b><div class="pr">$89</div><ul><li>Hand wash &amp; dry</li><li>Wheels &amp; tires</li><li>Interior vacuum</li></ul></div>
-          <div class="p hot"><b>Signature</b><div class="pr">$189</div><ul><li>Everything in Express</li><li>Clay bar &amp; sealant</li><li>Steam-cleaned interior</li></ul></div>
-          <div class="p"><b>Ceramic</b><div class="pr">$699</div><ul><li>Paint correction</li><li>2-year ceramic coating</li><li>Leather conditioning</li></ul></div>
+          <div class="p" data-pk="Express" data-pp="89" tabindex="0" role="button"><b>Express</b><div class="pr">$89</div><ul><li>Hand wash &amp; dry</li><li>Wheels &amp; tires</li><li>Interior vacuum</li></ul></div>
+          <div class="p hot" data-pk="Signature" data-pp="189" tabindex="0" role="button"><b>Signature</b><div class="pr">$189</div><ul><li>Everything in Express</li><li>Clay bar &amp; sealant</li><li>Steam-cleaned interior</li></ul></div>
+          <div class="p" data-pk="Ceramic" data-pp="699" tabindex="0" role="button"><b>Ceramic</b><div class="pr">$699</div><ul><li>Paint correction</li><li>2-year ceramic coating</li><li>Leather conditioning</li></ul></div>
         </div>
+        <button class="dx" id="ddGo" style="margin-top:22px;background:#d4af37;color:#07080b">Book Signature · $189</button>
       </div>
     </div>
 
@@ -228,7 +268,7 @@
           <label>Bedrooms<select id="cBed"><option value="1">1</option><option value="2">2</option><option value="3" selected>3</option><option value="4">4</option><option value="5">5+</option></select></label>
           <label>Clean type<select id="cType"><option value="1">Standard</option><option value="1.6">Deep clean</option><option value="1.9">Move-out</option></select></label>
           <div><div style="font-size:13px;color:#4b5875">Estimated price</div><div class="tot" id="cTot">$140</div></div>
-          <span class="btn" style="background:#2457d6">Book this clean</span>
+          <button class="btn" id="cGo" style="background:#2457d6;border:0;cursor:pointer">Book this clean</button>
         </div>
       </div>
     </div>
@@ -249,11 +289,12 @@
         <div style="font-weight:800;letter-spacing:.12em;color:#d9534f;font-size:14px">CRUMB &amp; CO. BAKERY</div>
         <h3 style="margin:12px 0">Baked at dawn. <span>Gone by noon.</span></h3>
         <div class="gr">
-          <div class="pc"><svg viewBox="0 0 200 110"><rect width="200" height="110" fill="#f6dcc0"/><ellipse cx="100" cy="68" rx="70" ry="28" fill="#c9843f"/><path d="M50 60q50-36 100 0" stroke="#a5652a" stroke-width="5" fill="none"/></svg><b>Butter croissant</b><span>$4</span></div>
-          <div class="pc"><svg viewBox="0 0 200 110"><rect width="200" height="110" fill="#fbe3e1"/><rect x="60" y="34" width="80" height="54" rx="8" fill="#f2b8b4"/><rect x="60" y="30" width="80" height="14" rx="7" fill="#fff"/><circle cx="100" cy="24" r="8" fill="#d9534f"/></svg><b>Strawberry layer cake</b><span>$38</span></div>
-          <div class="pc"><svg viewBox="0 0 200 110"><rect width="200" height="110" fill="#efe3d0"/><ellipse cx="100" cy="64" rx="64" ry="32" fill="#8a5a33"/><path d="M60 54l20 18M90 48l20 18M120 50l18 16" stroke="#c99a6a" stroke-width="5"/></svg><b>Country sourdough</b><span>$9</span></div>
-          <div class="pc"><svg viewBox="0 0 200 110"><rect width="200" height="110" fill="#f3e9df"/><circle cx="70" cy="60" r="26" fill="#a86b3c"/><circle cx="130" cy="60" r="26" fill="#a86b3c"/><g fill="#3d2314"><circle cx="62" cy="54" r="4"/><circle cx="76" cy="66" r="4"/><circle cx="124" cy="52" r="4"/><circle cx="138" cy="66" r="4"/></g></svg><b>Chocolate chip cookies</b><span>$3</span></div>
+          <div class="pc"><svg viewBox="0 0 200 110"><rect width="200" height="110" fill="#f6dcc0"/><ellipse cx="100" cy="68" rx="70" ry="28" fill="#c9843f"/><path d="M50 60q50-36 100 0" stroke="#a5652a" stroke-width="5" fill="none"/></svg><b>Butter croissant</b><span>$4</span><button class="dx bk" data-n="Butter croissant" data-p="4" style="display:block;width:100%;margin-top:10px;background:#3d2314;color:#fff4ea;padding:9px">Add to box</button></div>
+          <div class="pc"><svg viewBox="0 0 200 110"><rect width="200" height="110" fill="#fbe3e1"/><rect x="60" y="34" width="80" height="54" rx="8" fill="#f2b8b4"/><rect x="60" y="30" width="80" height="14" rx="7" fill="#fff"/><circle cx="100" cy="24" r="8" fill="#d9534f"/></svg><b>Strawberry layer cake</b><span>$38</span><button class="dx bk" data-n="Strawberry layer cake" data-p="38" style="display:block;width:100%;margin-top:10px;background:#3d2314;color:#fff4ea;padding:9px">Add to box</button></div>
+          <div class="pc"><svg viewBox="0 0 200 110"><rect width="200" height="110" fill="#efe3d0"/><ellipse cx="100" cy="64" rx="64" ry="32" fill="#8a5a33"/><path d="M60 54l20 18M90 48l20 18M120 50l18 16" stroke="#c99a6a" stroke-width="5"/></svg><b>Country sourdough</b><span>$9</span><button class="dx bk" data-n="Country sourdough" data-p="9" style="display:block;width:100%;margin-top:10px;background:#3d2314;color:#fff4ea;padding:9px">Add to box</button></div>
+          <div class="pc"><svg viewBox="0 0 200 110"><rect width="200" height="110" fill="#f3e9df"/><circle cx="70" cy="60" r="26" fill="#a86b3c"/><circle cx="130" cy="60" r="26" fill="#a86b3c"/><g fill="#3d2314"><circle cx="62" cy="54" r="4"/><circle cx="76" cy="66" r="4"/><circle cx="124" cy="52" r="4"/><circle cx="138" cy="66" r="4"/></g></svg><b>Chocolate chip cookies</b><span>$3</span><button class="dx bk" data-n="Chocolate chip cookies" data-p="3" style="display:block;width:100%;margin-top:10px;background:#3d2314;color:#fff4ea;padding:9px">Add to box</button></div>
         </div>
+        <button class="dx" id="bkGo" disabled style="margin-top:22px;background:#d9534f;color:#fff">Your box is empty</button>
       </div>
     </div>
 
@@ -271,7 +312,7 @@
     <div class="demo dg_" data-d="6">
       <div class="top">
         <div><div style="font:20px 'Bebas Neue';letter-spacing:.12em;color:#ff3b3b">IRON PEAK FITNESS</div><h3>STRONGER <span>STARTS</span> MONDAY.</h3><p style="color:#bbb;margin-top:12px;max-width:400px">Class schedules that update themselves, so members always know where to be.</p></div>
-        <table><thead><tr><th>Time</th><th>Class</th><th>Coach</th></tr></thead><tbody><tr><td>6:00 AM</td><td>Strength 101</td><td>Dana</td></tr><tr><td>7:15 AM</td><td>HIIT Burn</td><td>Chris</td></tr><tr><td>12:00 PM</td><td class="full">Spin, full</td><td>Ava</td></tr><tr><td>6:30 PM</td><td>Boxing basics</td><td>Leo</td></tr></tbody></table>
+        <table><thead><tr><th>Time</th><th>Class</th><th>Coach</th><th></th></tr></thead><tbody><tr><td>6:00 AM</td><td>Strength 101</td><td>Dana</td><td><button class="dx gj" data-c="Strength 101" data-t="6:00 AM" data-k="Dana" style="padding:8px 12px;background:#ff3b3b;color:#fff">Join</button></td></tr><tr><td>7:15 AM</td><td>HIIT Burn</td><td>Chris</td><td><button class="dx gj" data-c="HIIT Burn" data-t="7:15 AM" data-k="Chris" style="padding:8px 12px;background:#ff3b3b;color:#fff">Join</button></td></tr><tr><td>12:00 PM</td><td class="full">Spin, full</td><td>Ava</td><td><button class="dx gj" data-c="Spin" data-t="12:00 PM" data-k="Ava" style="padding:8px 12px;background:#333;color:#fff">Waitlist</button></td></tr><tr><td>6:30 PM</td><td>Boxing basics</td><td>Leo</td><td><button class="dx gj" data-c="Boxing basics" data-t="6:30 PM" data-k="Leo" style="padding:8px 12px;background:#ff3b3b;color:#fff">Join</button></td></tr></tbody></table>
       </div>
     </div>
 
@@ -282,15 +323,16 @@
 .dn_ h3{font:800 clamp(40px,5vw,58px)/1.04 'Inter Tight'}
 .dn_ .ap{background:#fff;border:1px solid #d6ebeb;border-radius:20px;padding:22px}
 .dn_ .days{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:12px 0}
-.dn_ .days span{text-align:center;border-radius:10px;padding:10px 0;background:#eaf6f6;font-size:13px;font-weight:600}
-.dn_ .days span.on{background:#0f8b8d;color:#fff}
+.dn_ .days button{text-align:center;border:0;border-radius:10px;padding:10px 0;background:#eaf6f6;font:600 13px Inter;color:#0b3b3c;cursor:pointer;line-height:1.3}
+.dn_ .days button[aria-pressed=true]{background:#0f8b8d;color:#fff}
 </style>
     <div class="demo dn_" data-d="7">
       <div class="top">
         <div><div style="font-weight:800;letter-spacing:.1em;color:#0f8b8d;font-size:14px">BRIGHTSIDE FAMILY DENTAL</div><h3 style="margin:12px 0">Gentle care for the whole family.</h3><p style="color:#3e6667;max-width:420px">Clear services, new-patient forms and online booking: everything a nervous patient wants to see before calling.</p></div>
-        <div class="ap"><b>Book a cleaning</b><div class="days"><span>Mon<br>12</span><span class="on">Tue<br>13</span><span>Wed<br>14</span><span>Thu<br>15</span><span>Fri<br>16</span></div><span class="btn" style="background:#0f8b8d;width:100%">Request 9:30 AM</span></div>
+        <div class="ap"><b>Book a cleaning</b><div class="days" id="dDays"></div><div class="days" id="dTimes" style="grid-template-columns:repeat(3,1fr)"></div><button class="btn" id="dGo" style="background:#0f8b8d;width:100%;border:0;cursor:pointer">Request appointment</button></div>
       </div>
     </div>
+    <div class="okx" id="okx" role="status" aria-live="polite"><div><div class="ck"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><h4 id="okT"></h4><p id="okS" style="color:var(--soft)"></p><code id="okR"></code><div class="rows" id="okRows"></div><div class="acts"><button class="btn" id="okBack">Try it again</button><a class="btn line" href="designs/">See the full sites</a></div></div></div>
   </div>
   <p class="note">Sample designs for made-up businesses, to show the range. Your site is designed around your own business, photos and colors.</p>
 </div></section>
@@ -322,7 +364,7 @@
   <p class="rv" style="margin-top:26px"><a class="btn line" href="process/">The full process <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
 </div></section>
 
-<section class="sec"><div class="wrap"><div class="band rv s"><svg class="seal" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="cp" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1 -92 0"/></defs><circle cx="60" cy="60" r="58" fill="#ff4d2e"/><text font-family="Inter Tight" font-weight="800" font-size="11.5" letter-spacing="2.6" fill="#fff"><textPath href="#cp">LOVE IT OR PAY NOTHING · LOVE IT OR PAY NOTHING ·</textPath></text><path d="M44 61l11 11 22-24" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Love it or pay nothing.</h3><p>We build your site before you spend a cent. If it isn't right, tell us what to change. If you still don't want it, you owe nothing. No contract, no card on file.</p></div><a class="btn" href="start/">Claim my free preview <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></section>
+<section class="sec"><div class="wrap"><div class="band rv s"><svg class="seal" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="cp" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1 -92 0"/></defs><circle cx="60" cy="60" r="58" fill="#ff4d2e"/><g class="ring"><text font-family="Inter Tight" font-weight="800" font-size="10.5" fill="#fff"><textPath href="#cp" textLength="284" lengthAdjust="spacing">LOVE IT OR PAY NOTHING • NO RISK •</textPath></text></g><path d="M44 61l11 11 22-24" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Love it or pay nothing.</h3><p>We build your site before you spend a cent. If it isn't right, tell us what to change. If you still don't want it, you owe nothing. No contract, no card on file.</p></div><a class="btn" href="start/">Claim my free preview <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></section>
 
 <style>
 .ptease{padding:20px 0 96px}
@@ -354,7 +396,7 @@
   </div>
 </section>
 <footer class="site"><div class="wrap">
-  <div><a class="logo" href="" style="margin-bottom:10px"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#0e0e12"/><path d="M19 44a9 9 0 0 1 1.2-17.9A12.5 12.5 0 0 1 44.4 23a10.5 10.5 0 0 1 .6 21z" fill="#ff4d2e"/><path d="M27 37.5c2.4 2.2 7.6 2.2 10 0" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/><path d="M48 9l1.6 4.4L54 15l-4.4 1.6L48 21l-1.6-4.4L42 15l4.4-1.6z" fill="#ffd84a"/></svg>SereCloud</a><p>Websites for local businesses, built before you pay.</p><p style="margin-top:10px"><a href="mailto:luke@serecloud.com" style="display:inline;font-weight:600;color:var(--ink)">luke@serecloud.com</a></p></div>
+  <div><a class="logo" href="" style="margin-bottom:10px"><img src="/assets/logo-mark.svg" width="34" height="34" alt="" style="border-radius:8px">SereCloud</a><p>Websites for local businesses, built before you pay.</p><p style="margin-top:10px"><a href="mailto:luke@serecloud.com" style="display:inline;font-weight:600;color:var(--ink)">luke@serecloud.com</a></p></div>
   <div><b>Explore</b><a href="designs/">Designs</a><a href="process/">How it works</a><a href="pricing/">Pricing</a><a href="about/">About</a></div>
   <div><b>Help</b><a href="faq/">FAQ</a><a href="guides/">Guides</a><a href="guides/connect-your-domain/">Connect your domain</a><a href="start/">Claim a free preview</a></div>
   <div class="base">© <span data-year>2026</span> SereCloud. Payments are processed securely by Stripe. Sample designs show made-up businesses.</div>
@@ -376,6 +418,34 @@ $('slots').addEventListener('click',e=>{const b=e.target.closest('button');if(!b
 $('baR').addEventListener('input',e=>{$('after').style.clipPath=`inset(0 0 0 ${e.target.value}%)`;});
 const calc=()=>{const v=Math.round((60+parseInt($('cBed').value)*27)*parseFloat($('cType').value)/5)*5;$('cTot').textContent='$'+v;};
 $('cBed').addEventListener('change',calc);$('cType').addEventListener('change',calc);calc();
+const ok=document.getElementById('okx');let okT;
+const done=(t,sub,rows)=>{auto=false;$('okT').textContent=t;$('okS').textContent=sub;$('okR').textContent='SC-'+Math.random().toString(36).slice(2,7).toUpperCase();$('okRows').innerHTML=rows.map(([a,b])=>`<div><span>${a}</span><span>${b}</span></div>`).join('');ok.classList.add('on');};
+$('okBack').onclick=()=>ok.classList.remove('on');
+$('tabs').addEventListener('click',()=>ok.classList.remove('on'));
+// restaurant
+let rc=[];document.querySelectorAll('.addx').forEach(b=>b.onclick=()=>{rc.push([b.dataset.r,+b.dataset.p]);const t=rc.reduce((a,x)=>a+x[1],0);$('rGo').disabled=false;$('rGo').textContent=`Order ${rc.length} item${rc.length>1?'s':''} for pickup · $${t}`;b.textContent='✓';setTimeout(()=>b.textContent='+',700);});
+$('rGo').onclick=()=>{const t=rc.reduce((a,x)=>a+x[1],0);const r=new Date(Date.now()+25*60000);done('Order placed!','The kitchen has it. We\'ll text you when it\'s ready.',[['Items',rc.map(x=>x[0]).join(', ')],['Total','$'+t],['Ready around',r.toLocaleTimeString([], {hour:'numeric',minute:'2-digit'})]]);rc=[];$('rGo').disabled=true;$('rGo').textContent='Tap + to start an order';};
+// barber
+$('slotGo').onclick=()=>{const t=document.querySelector('#slots [aria-pressed=true]')?.textContent||'11:15';done('You\'re booked.','Marcus will see you Saturday. A reminder text goes out the night before.',[['Service','Skin fade + beard'],['Barber','Marcus'],['Time','Saturday, '+t]]);};
+// lawn
+$('lwGo').onclick=()=>{const z=$('lwZip').value.trim();if(!/^\d{5}$/.test(z)){$('lwZip').focus();$('lwZip').style.borderColor='#d93025';return;}$('lwZip').style.borderColor='';done('Quote on its way.','Weekly mowing for most yards near you runs $35 to $45 a visit.',[['ZIP',z],['First visit','This week'],['Next step','We text you a firm price']]);};
+// detailing
+let dk=['Signature',189];document.querySelectorAll('.dd_ .p').forEach(p=>{const sel=()=>{document.querySelectorAll('.dd_ .p').forEach(x=>x.classList.toggle('hot',x===p));dk=[p.dataset.pk,+p.dataset.pp];$('ddGo').textContent=`Book ${dk[0]} · $${dk[1]}`;};p.onclick=sel;p.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();sel();}};});
+$('ddGo').onclick=()=>done('Detail booked.','We\'ll bring the water and power. Pay after you see the shine.',[['Package',dk[0]],['Price','$'+dk[1]],['When','Thursday, 9 AM']]);
+// cleaning
+$('cGo').onclick=()=>done('Clean booked.','Your cleaner arrives with all supplies.',[['Home',$('cBed').value+' bedrooms'],['Type',$('cType').options[$('cType').selectedIndex].text],['Price',$('cTot').textContent]]);
+// bakery
+let box=[];document.querySelectorAll('.bk').forEach(b=>b.onclick=()=>{box.push([b.dataset.n,+b.dataset.p]);const t=box.reduce((a,x)=>a+x[1],0);$('bkGo').disabled=false;$('bkGo').textContent=`Reserve my box (${box.length}) · $${t}`;b.textContent='Added ✓';setTimeout(()=>b.textContent='Add to box',800);});
+$('bkGo').onclick=()=>{const t=box.reduce((a,x)=>a+x[1],0);done('Box reserved.','It\'s set aside with your name, even if we sell out.',[['Items',box.map(x=>x[0]).join(', ')],['Total','$'+t],['Pickup','Tomorrow, 7 to 11 AM']]);box=[];$('bkGo').disabled=true;$('bkGo').textContent='Your box is empty';};
+// gym
+document.querySelectorAll('.gj').forEach(b=>b.onclick=()=>{const w=b.textContent==='Waitlist';done(w?'You\'re on the waitlist.':'Spot saved.',w?'We\'ll text you the moment a spot opens.':'Show up 5 minutes early. Bring water.',[['Class',b.dataset.c],['Time',b.dataset.t],['Coach',b.dataset.k]]);});
+// dental
+{const D=['Mon','Tue','Wed','Thu','Fri'];const now=new Date();const days=[];for(let d=new Date(now);days.length<5;d.setDate(d.getDate()+1)){if(d>now&&d.getDay()>0&&d.getDay()<6)days.push(new Date(d));}
+ $('dDays').innerHTML=days.map((d,i)=>`<button aria-pressed="${i===1}" data-d="${d.toDateString()}">${D[d.getDay()-1]}<br>${d.getDate()}</button>`).join('');
+ $('dTimes').innerHTML=['8:30 AM','9:30 AM','2:00 PM'].map((t,i)=>`<button aria-pressed="${i===1}">${t}</button>`).join('');
+ [$('dDays'),$('dTimes')].forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));}));
+ $('dGo').onclick=()=>{const d=document.querySelector('#dDays [aria-pressed=true]'),t=document.querySelector('#dTimes [aria-pressed=true]');done('Appointment requested.','We\'ll confirm by text within the hour and email your new-patient forms.',[['Visit','Cleaning & exam'],['Day',new Date(d.dataset.d).toLocaleDateString([], {weekday:'long',month:'short',day:'numeric'})],['Time',t.textContent]]);};}
+
 const feats=[['Click-to-call','One tap from a phone straight to your line.','M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2'],['Online booking','Let customers pick a time while they\u2019re ready.','M4 6h16v14H4zM4 10h16M9 3v5M15 3v5'],['Instant quotes','Price calculators that turn browsers into leads.','M5 3h14v18H5zM8 7h8M8 12h2M14 12h2M8 16h2M14 16h2'],['Menus & price lists','Always current, easy to read on any screen.','M6 4h12v16H6zM9 8h6M9 12h6M9 16h4'],['Photo galleries','Show off the work that wins you jobs.','M3 5h18v14H3zM3 15l5-5 4 4 3-3 6 6'],['Maps & service areas','Show exactly where you work.','M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11zM12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4']];
 $('feats').innerHTML=feats.map(([t,d,p],i)=>`<div class="card f rv" style="--d:${i*.07}s"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ff4d2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${p}"/></svg></div><h3>${t}</h3><p>${d}</p></div>`).join('');
 document.querySelectorAll('#feats .rv').forEach(el=>{const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){el.classList.add('in');o.disconnect();}}),{threshold:.15});o.observe(el);});
