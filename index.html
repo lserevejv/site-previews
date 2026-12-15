@@ -5,56 +5,28 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SereCloud · Websites for local businesses, built before you pay</title>
 <meta name="description" content="SereCloud designs websites for local businesses: restaurants, barbers, contractors, detailers, clinics, gyms and more. We build your site first. You see it free and only pay if you keep it.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,600&family=Bebas+Neue&family=Fraunces:wght@600;800&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+<link rel="canonical" href="https://serecloud.com/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="SereCloud"><meta property="og:title" content="SereCloud · Websites for local businesses, built before you pay"><meta property="og:description" content="SereCloud designs websites for local businesses: restaurants, barbers, contractors, detailers, clinics, gyms and more. We build your site first. You see it free and only pay if you keep it."><meta property="og:url" content="https://serecloud.com/"><meta property="og:image" content="https://serecloud.com/assets/og.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ff4d2e">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,600&family=Bebas+Neue&family=Fraunces:wght@600;800&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Crect width='34' height='34' rx='10' fill='%230e0e12'/%3E%3Cpath d='M10 23a5 5 0 0 1 .7-9.95A6.5 6.5 0 0 1 23.3 12a5.5 5.5 0 0 1 .7 11z' fill='%23ff4d2e'/%3E%3C/svg%3E">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 </head>
 <body>
-<header class="site"><div class="nav">
-  <a class="logo" href=""><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#0e0e12"/><path d="M10 23a5 5 0 0 1 .7-9.95A6.5 6.5 0 0 1 23.3 12a5.5 5.5 0 0 1 .7 11z" fill="#ff4d2e"/></svg>SereCloud</a>
+<a href="#main" class="skip" style="position:absolute;left:-999px;top:8px;background:#0e0e12;color:#fff;padding:10px 14px;border-radius:8px;z-index:99" onfocus="this.style.left='8px'" onblur="this.style.left='-999px'">Skip to content</a>
+<header class="site" data-root=""><div class="nav">
+  <a class="logo" href="" aria-label="SereCloud home"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#0e0e12"/><path d="M19 44a9 9 0 0 1 1.2-17.9A12.5 12.5 0 0 1 44.4 23a10.5 10.5 0 0 1 .6 21z" fill="#ff4d2e"/><path d="M27 37.5c2.4 2.2 7.6 2.2 10 0" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/><path d="M48 9l1.6 4.4L54 15l-4.4 1.6L48 21l-1.6-4.4L42 15l4.4-1.6z" fill="#ffd84a"/></svg>SereCloud</a>
   <button class="menuBtn" aria-label="Menu" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-  <nav>
-    <a class="t" href="designs/" >Designs</a>
-    <a class="t" href="process/" >How it works</a>
-    <a class="t" href="pricing/" >Pricing</a>
-    <a class="t" href="about/" >About</a>
-    <a class="btn" href="#claim">Claim my free preview</a>
-  </nav>
+  <nav><a class="t" href="designs/">Designs</a><a class="t" href="process/">How it works</a><a class="t" href="pricing/">Pricing</a><a class="t" href="guides/">Guides</a><a class="t" href="faq/">FAQ</a><a class="t" href="about/">About</a><a class="btn" href="start/">Claim my free preview</a></nav>
 </div></header>
-
-<style>
-.hero{padding:70px 0 70px;position:relative;overflow:clip}
-.hero .wrap{display:grid;gap:48px;align-items:center}
-@media(min-width:1000px){.hero .wrap{grid-template-columns:1fr 1.05fr}}
-.pill{display:inline-flex;gap:8px;align-items:center;background:var(--warm);border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px;margin-bottom:22px}
-.pill i{width:8px;height:8px;border-radius:50%;background:var(--hot);box-shadow:0 0 0 0 rgba(255,77,46,.6);animation:ping 2s infinite}
-@keyframes ping{70%{box-shadow:0 0 0 10px rgba(255,77,46,0)}100%{box-shadow:0 0 0 0 rgba(255,77,46,0)}}
-.hero h1{font-size:clamp(44px,6.4vw,80px);margin-bottom:22px;max-width:13ch}
-.hero h1 em{font-style:normal;color:var(--hot)}
-.hero .lead{max-width:520px;margin-bottom:30px}
-.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.cta small{color:var(--soft);font-size:14px;width:100%}
-.stack{position:relative;height:520px}
-.stack .m{position:absolute;width:74%;border-radius:16px;overflow:hidden;box-shadow:0 34px 70px -28px rgba(14,14,18,.5);border:1px solid rgba(0,0,0,.08);background:#fff;transition:translate .4s var(--ease)}
-.stack .m1{left:0;top:30px;rotate:-5deg;animation:bob 7s ease-in-out infinite}
-.stack .m2{right:0;top:0;rotate:4deg;z-index:2;animation:bob 8s ease-in-out infinite reverse}
-.stack .m3{left:13%;bottom:0;rotate:-1deg;z-index:3;animation:bob 9s ease-in-out infinite}
-@keyframes bob{50%{transform:translateY(-12px)}}
-.stack .chip{position:absolute;z-index:4;background:#fff;border-radius:14px;padding:10px 14px;font-weight:700;font-size:14px;box-shadow:0 18px 40px -18px rgba(14,14,18,.45);display:flex;gap:8px;align-items:center}
-.stack .chip b{color:var(--hot)}
-@media(max-width:600px){.stack{height:440px}.stack .m{width:88%}.stack .chip{display:none}}
-.hero .blob{background:#ffb4a3;top:-120px;right:-140px}
-.hero .blob.b2{background:#a9c1ff;left:-200px;top:200px;animation-delay:-6s}
-</style>
-<main id="top">
+<main id="main">
 <section class="hero"><span class="blob"></span><span class="blob b2"></span><div class="wrap">
   <div>
     <span class="pill rv"><i></i>Built for you first. Pay only if you keep it.</span>
     <h1 class="split">Websites that make local businesses look <em>big.</em></h1>
     <p class="lead rv" style="--d:.35s">Restaurants, barbers, contractors, detailers, clinics, gyms. SereCloud designs a site around your business, sends you a free preview, and you decide if it's worth keeping.</p>
-    <div class="cta rv" style="--d:.5s"><a class="btn" href="#claim">Claim my free preview <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn line" href="designs/">See the designs</a><small>No card needed for the preview. No contracts.</small></div>
+    <div class="cta rv" style="--d:.5s"><a class="btn" href="start/">Claim my free preview <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn line" href="designs/">See the designs</a><small>No card needed for the preview. No contracts.</small></div>
   </div>
   <div class="stack rv r" style="--d:.2s" aria-hidden="true">
     <div class="m m1" data-par="14">
@@ -90,6 +62,31 @@
 <div class="ticker" aria-hidden="true"><div class="row" id="tick1"></div><div class="row rev" id="tick2"></div></div>
 
 <style>
+.street{padding:60px 0 0;overflow:hidden}
+.street .cap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:end;margin-bottom:24px}
+.street svg{display:block;width:100%;height:auto}
+.street .shop{transition:transform .5s var(--ease);transform-origin:bottom center;transform-box:fill-box}
+.street .shop:hover{transform:translateY(-8px)}
+.street .lit{animation:glow 3.5s ease-in-out infinite}
+@keyframes glow{50%{opacity:.55}}
+.street .car{animation:drive 16s linear infinite}
+@keyframes drive{from{transform:translateX(-200px)}to{transform:translateX(1400px)}}
+</style>
+<section class="street" aria-label="Illustration of a main street with local shops"><div class="wrap">
+  <div class="cap"><div><span class="kick rv">Who we build for</span><h2 class="h2 split">The businesses that make Main Street.</h2></div><p class="rv" style="color:var(--soft);max-width:420px">Barbers, bakers, mechanics, dentists, cafés. If customers search for you before they call, you need a site that answers them.</p></div>
+  <svg viewBox="0 0 1200 330" class="rv s" role="img" aria-label="Row of illustrated storefronts: café, barber, bakery, auto repair, dental office and florist">
+    <rect y="292" width="1200" height="38" fill="#2b2c33"/><g fill="#f5f3ef"><rect x="40" y="309" width="60" height="5" rx="2"/><rect x="200" y="309" width="60" height="5" rx="2"/><rect x="360" y="309" width="60" height="5" rx="2"/><rect x="520" y="309" width="60" height="5" rx="2"/><rect x="680" y="309" width="60" height="5" rx="2"/><rect x="840" y="309" width="60" height="5" rx="2"/><rect x="1000" y="309" width="60" height="5" rx="2"/></g>
+    <rect y="276" width="1200" height="16" fill="#d9d5cc"/>
+    <g class="shop"><rect x="20" y="120" width="170" height="156" fill="#ffd9c7"/><rect x="20" y="100" width="170" height="26" fill="#ff8a3d"/><path d="M20 126h170v18c-14 10-28 10-42 0-14 10-28 10-43 0-14 10-28 10-42 0-14 10-29 10-43 0z" fill="#fff"/><text x="105" y="119" text-anchor="middle" font-family="Inter Tight" font-weight="800" font-size="15" fill="#fff">CAFÉ</text><rect x="40" y="165" width="70" height="70" rx="6" fill="#fff7e0"/><rect class="lit" x="40" y="165" width="70" height="70" rx="6" fill="#ffd84a" opacity=".35"/><rect x="125" y="170" width="45" height="106" rx="4" fill="#7a4a2a"/><circle cx="163" cy="224" r="3" fill="#ffd84a"/></g>
+    <g class="shop"><rect x="205" y="90" width="160" height="186" fill="#1b1d26"/><rect x="230" y="110" width="110" height="34" rx="6" fill="#e7ff3a"/><text x="285" y="133" text-anchor="middle" font-family="Bebas Neue" font-size="24" fill="#111">BARBER</text><rect x="225" y="160" width="74" height="80" rx="4" fill="#2f3344"/><rect class="lit" x="225" y="160" width="74" height="80" rx="4" fill="#e7ff3a" opacity=".18"/><rect x="310" y="166" width="38" height="110" rx="4" fill="#3b4058"/><g><rect x="350" y="150" width="10" height="56" rx="5" fill="#fff"/><path d="M350 160l10-6M350 172l10-6M350 184l10-6M350 196l10-6" stroke="#e53935" stroke-width="3"/></g></g>
+    <g class="shop"><rect x="380" y="130" width="170" height="146" fill="#fff4ea"/><path d="M380 130h170l-12-30H392z" fill="#d9534f"/><text x="465" y="122" text-anchor="middle" font-family="Fraunces" font-weight="800" font-size="16" fill="#fff">Bakery</text><rect x="398" y="160" width="84" height="70" rx="6" fill="#fff"/><g fill="#c9843f"><ellipse cx="420" cy="214" rx="14" ry="7"/><ellipse cx="452" cy="214" rx="14" ry="7"/><circle cx="436" cy="196" r="9"/></g><rect x="496" y="166" width="40" height="110" rx="4" fill="#8a5a33"/></g>
+    <g class="shop"><rect x="565" y="110" width="200" height="166" fill="#dfe7f2"/><rect x="565" y="96" width="200" height="22" fill="#1f3247"/><text x="665" y="112" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="14" letter-spacing="2" fill="#fff">AUTO REPAIR</text><rect x="585" y="140" width="160" height="136" fill="#9fb0c4"/><g stroke="#8496ab" stroke-width="3"><path d="M585 165h160M585 190h160M585 215h160M585 240h160"/></g><path d="M612 262l10-16c3-4 7-6 12-6h62c5 0 9 2 12 6l10 16v10H612z" fill="#c62828"/><circle cx="636" cy="272" r="8" fill="#14202e"/><circle cx="708" cy="272" r="8" fill="#14202e"/></g>
+    <g class="shop"><rect x="780" y="100" width="180" height="176" fill="#eaf6f6"/><rect x="800" y="115" width="140" height="30" rx="15" fill="#0f8b8d"/><text x="870" y="135" text-anchor="middle" font-family="Inter Tight" font-weight="800" font-size="14" fill="#fff">DENTAL</text><g><rect x="800" y="160" width="60" height="60" rx="6" fill="#fff"/><rect x="870" y="160" width="60" height="60" rx="6" fill="#fff"/><path d="M890 176c6-6 14-6 20 0 4 4 2 14-2 22-2 4-6 4-8 0-1-2-2-2-3 0-2 4-6 4-8 0-4-8-6-18 1-22z" fill="#0f8b8d"/></g><rect x="845" y="228" width="50" height="48" rx="4" fill="#0b6b6d"/></g>
+    <g class="shop"><rect x="975" y="125" width="205" height="151" fill="#f1e7ff"/><path d="M975 125h205v14c-17 10-34 10-51 0-17 10-34 10-51 0-17 10-34 10-51 0-17 10-35 10-52 0z" fill="#7b4fd6"/><text x="1077" y="116" text-anchor="middle" font-family="Playfair Display" font-weight="700" font-size="18" fill="#7b4fd6">Florist</text><rect x="995" y="160" width="100" height="74" rx="6" fill="#fff"/><g><circle cx="1020" cy="196" r="9" fill="#ff6b8a"/><circle cx="1042" cy="188" r="9" fill="#ffd84a"/><circle cx="1064" cy="198" r="9" fill="#ff8a3d"/><path d="M1020 205v20M1042 197v28M1064 207v18" stroke="#2e8b57" stroke-width="3"/></g><rect x="1110" y="168" width="48" height="108" rx="4" fill="#5a3aa3"/></g>
+    <g class="car"><path d="M0 286l12-16c4-5 9-8 15-8h58c6 0 11 3 15 8l12 16v8H0z" fill="#ff4d2e"/><path d="M28 266h56l-8-10H36z" fill="#ffd9c7"/><circle cx="26" cy="294" r="9" fill="#0e0e12"/><circle cx="90" cy="294" r="9" fill="#0e0e12"/></g>
+  </svg>
+</div></section>
+<style>
 .facts{padding:70px 0 10px}
 .facts .grid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
 .fact{border-left:3px solid var(--hot);padding:6px 0 6px 18px}
@@ -98,7 +95,7 @@
 </style>
 <section class="facts"><div class="wrap"><div class="grid">
   <div class="fact rv"><b data-count="0" data-pre="$">$0</b><span>to see your site</span></div>
-  <div class="fact rv" style="--d:.1s"><b data-count="8">8</b><span>design styles you can browse right now</span></div>
+  <div class="fact rv" style="--d:.1s"><b>&infin;</b><span>styles: every site is designed from scratch</span></div>
   <div class="fact rv" style="--d:.2s"><b>1–2 <small style="font-size:.5em">days</small></b><span>from hello to your preview link</span></div>
   <div class="fact rv" style="--d:.3s"><b data-count="100" data-suf="%">100%</b><span>mobile-friendly, every site</span></div>
 </div></div></section>
@@ -325,37 +322,42 @@
   <p class="rv" style="margin-top:26px"><a class="btn line" href="process/">The full process <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
 </div></section>
 
-<section class="sec"><div class="wrap"><div class="band rv s"><svg class="seal" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="cp" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1 -92 0"/></defs><circle cx="60" cy="60" r="58" fill="#ff4d2e"/><text font-family="Inter Tight" font-weight="800" font-size="11.5" letter-spacing="2.6" fill="#fff"><textPath href="#cp">LOVE IT OR PAY NOTHING · LOVE IT OR PAY NOTHING ·</textPath></text><path d="M44 61l11 11 22-24" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Love it or pay nothing.</h3><p>We build your site before you spend a cent. If it isn't right, tell us what to change. If you still don't want it, you owe nothing. No contract, no card on file.</p></div><a class="btn" href="#claim">Claim my free preview <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></section>
+<section class="sec"><div class="wrap"><div class="band rv s"><svg class="seal" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="cp" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1 -92 0"/></defs><circle cx="60" cy="60" r="58" fill="#ff4d2e"/><text font-family="Inter Tight" font-weight="800" font-size="11.5" letter-spacing="2.6" fill="#fff"><textPath href="#cp">LOVE IT OR PAY NOTHING · LOVE IT OR PAY NOTHING ·</textPath></text><path d="M44 61l11 11 22-24" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Love it or pay nothing.</h3><p>We build your site before you spend a cent. If it isn't right, tell us what to change. If you still don't want it, you owe nothing. No contract, no card on file.</p></div><a class="btn" href="start/">Claim my free preview <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></section>
 
 <style>
 .ptease{padding:20px 0 96px}
-.ptease .grid{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-top:30px}
+.ptease .grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:30px}
+.ptease .card{position:relative}
+.ptease .tn{font:800 20px 'Inter Tight'}
+.ptease .flag{position:absolute;top:-13px;left:24px;background:var(--hot);color:#fff;font-weight:700;font-size:13px;padding:4px 12px;border-radius:999px}
 .ptease .a{font:800 58px/1 'Inter Tight';letter-spacing:-.04em;margin:12px 0}
 .ptease .a small{font:600 17px Inter;color:var(--soft);letter-spacing:0}
 .ptease .card.main{border:2px solid var(--ink)}
 </style>
 <section class="ptease"><div class="wrap">
   <span class="kick rv">Pricing</span>
-  <h2 class="h2 split">One price. Yours to keep.</h2>
-  <div class="grid">
-    <div class="card main rv"><b style="font:800 20px 'Inter Tight'">Your website</b><div class="a">$499 <small>one time</small></div><p>Custom design, mobile-first, click-to-call, booking or quotes, changes before launch included.</p></div>
-    <div class="card rv" style="--d:.12s"><b style="font:800 20px 'Inter Tight'">Hosting &amp; updates</b><div class="a">$4.99 <small>/ month, optional</small></div><p>We keep it fast and online, make small updates, and help connect your own domain.</p></div>
+  <h2 class="h2 split">Pick a size. Pay once. Yours to keep.</h2>
+  <div class="grid tiers">
+    <div class="card rv"><b class="tn">Starter</b><div class="a">$499</div><p>One powerful page with click-to-call, services, photos and contact.</p></div>
+    <div class="card main rv" style="--d:.1s"><span class="flag">Most popular</span><b class="tn">Growth</b><div class="a">$899</div><p>Up to 5 pages: services, gallery, about, reviews from your real customers, contact.</p></div>
+    <div class="card rv" style="--d:.2s"><b class="tn">Pro</b><div class="a">$1,499</div><p>Online booking, ordering or quote calculators, built around how you take jobs.</p></div>
   </div>
-  <p class="rv" style="margin-top:22px"><a class="btn line" href="pricing/">Compare everything <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+  <p class="rv" style="margin-top:14px;color:var(--soft)">Optional care plan: <b style="color:var(--ink)">$19/month</b> for hosting, updates and support. One-time prices, paid only after you've seen your site.</p>
+  <p class="rv" style="margin-top:18px"><a class="btn line" href="pricing/">Compare plans and estimate yours <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
 </div></section>
 </main>
 <section class="cta-final" id="claim">
   <span class="ring" style="width:520px;height:520px;right:-160px;top:-180px"></span><span class="ring" style="width:300px;height:300px;left:-90px;bottom:-120px;animation-delay:2s"></span>
   <div class="wrap">
-    <div class="rv"><h2>Claim your free website preview.</h2><p>Email us your business name and town. We build your preview and send you the link, usually within a day or two. You only pay if you keep it.</p></div>
-    <div class="box rv r"><b style="font:800 21px 'Inter Tight'">Start here</b><a class="btn dark" href="mailto:luke@serecloud.com?subject=Free%20website%20preview&amp;body=Business%20name%3A%0ATown%3A%0AWhat%20you%20do%3A">Email luke@serecloud.com <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><small>Business name, town and what you do. That's all we need.</small></div>
+    <div class="rv"><h2>Claim your free website preview.</h2><p>Tell us about your business in about a minute. We build your preview and send you the link, usually within a day or two. You only pay if you keep it.</p></div>
+    <div class="box rv r"><b style="font:800 21px 'Inter Tight'">Start here</b><a class="btn dark" href="start/">Claim my free preview <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><small style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">Prefer email? <a href="mailto:luke@serecloud.com">luke@serecloud.com</a><button class="copy" data-copy="luke@serecloud.com">Copy</button></small></div>
   </div>
 </section>
 <footer class="site"><div class="wrap">
-  <div><a class="logo" href="" style="margin-bottom:10px"><svg width="30" height="30" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#0e0e12"/><path d="M10 23a5 5 0 0 1 .7-9.95A6.5 6.5 0 0 1 23.3 12a5.5 5.5 0 0 1 .7 11z" fill="#ff4d2e"/></svg>SereCloud</a><p>Websites for local businesses, built before you pay.</p></div>
+  <div><a class="logo" href="" style="margin-bottom:10px"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#0e0e12"/><path d="M19 44a9 9 0 0 1 1.2-17.9A12.5 12.5 0 0 1 44.4 23a10.5 10.5 0 0 1 .6 21z" fill="#ff4d2e"/><path d="M27 37.5c2.4 2.2 7.6 2.2 10 0" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/><path d="M48 9l1.6 4.4L54 15l-4.4 1.6L48 21l-1.6-4.4L42 15l4.4-1.6z" fill="#ffd84a"/></svg>SereCloud</a><p>Websites for local businesses, built before you pay.</p><p style="margin-top:10px"><a href="mailto:luke@serecloud.com" style="display:inline;font-weight:600;color:var(--ink)">luke@serecloud.com</a></p></div>
   <div><b>Explore</b><a href="designs/">Designs</a><a href="process/">How it works</a><a href="pricing/">Pricing</a><a href="about/">About</a></div>
-  <div><b>Contact</b><a href="mailto:luke@serecloud.com">luke@serecloud.com</a><a href="#claim">Claim a free preview</a></div>
-  <div class="base">© <span data-year>2026</span> SereCloud. Payments are processed securely by Stripe.</div>
+  <div><b>Help</b><a href="faq/">FAQ</a><a href="guides/">Guides</a><a href="guides/connect-your-domain/">Connect your domain</a><a href="start/">Claim a free preview</a></div>
+  <div class="base">© <span data-year>2026</span> SereCloud. Payments are processed securely by Stripe. Sample designs show made-up businesses.</div>
 </div></footer>
 <script src="assets/site.js"></script>
 <script>

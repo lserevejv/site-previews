@@ -4,98 +4,150 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pricing · SereCloud</title>
-<meta name="description" content="SereCloud pricing: $499 one-time for a custom website, optional $4.99/month hosting and updates, and nothing upfront.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,600&family=Bebas+Neue&family=Fraunces:wght@600;800&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+<meta name="description" content="SereCloud pricing: Starter $499, Growth $899, Pro $1,499, one-time, plus an optional $19/month care plan. See your site free before you pay.">
+<link rel="canonical" href="https://serecloud.com/pricing/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="SereCloud"><meta property="og:title" content="Pricing · SereCloud"><meta property="og:description" content="SereCloud pricing: Starter $499, Growth $899, Pro $1,499, one-time, plus an optional $19/month care plan. See your site free before you pay."><meta property="og:url" content="https://serecloud.com/pricing/"><meta property="og:image" content="https://serecloud.com/assets/og.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ff4d2e">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,600&family=Bebas+Neue&family=Fraunces:wght@600;800&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Crect width='34' height='34' rx='10' fill='%230e0e12'/%3E%3Cpath d='M10 23a5 5 0 0 1 .7-9.95A6.5 6.5 0 0 1 23.3 12a5.5 5.5 0 0 1 .7 11z' fill='%23ff4d2e'/%3E%3C/svg%3E">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 </head>
 <body>
-<header class="site"><div class="nav">
-  <a class="logo" href="../"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#0e0e12"/><path d="M10 23a5 5 0 0 1 .7-9.95A6.5 6.5 0 0 1 23.3 12a5.5 5.5 0 0 1 .7 11z" fill="#ff4d2e"/></svg>SereCloud</a>
+<a href="#main" class="skip" style="position:absolute;left:-999px;top:8px;background:#0e0e12;color:#fff;padding:10px 14px;border-radius:8px;z-index:99" onfocus="this.style.left='8px'" onblur="this.style.left='-999px'">Skip to content</a>
+<header class="site" data-root="../"><div class="nav">
+  <a class="logo" href="../" aria-label="SereCloud home"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#0e0e12"/><path d="M19 44a9 9 0 0 1 1.2-17.9A12.5 12.5 0 0 1 44.4 23a10.5 10.5 0 0 1 .6 21z" fill="#ff4d2e"/><path d="M27 37.5c2.4 2.2 7.6 2.2 10 0" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/><path d="M48 9l1.6 4.4L54 15l-4.4 1.6L48 21l-1.6-4.4L42 15l4.4-1.6z" fill="#ffd84a"/></svg>SereCloud</a>
   <button class="menuBtn" aria-label="Menu" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-  <nav>
-    <a class="t" href="../designs/" >Designs</a>
-    <a class="t" href="../process/" >How it works</a>
-    <a class="t" href="../pricing/" aria-current="page">Pricing</a>
-    <a class="t" href="../about/" >About</a>
-    <a class="btn" href="../#claim">Claim my free preview</a>
-  </nav>
+  <nav><a class="t" href="../designs/">Designs</a><a class="t" href="../process/">How it works</a><a class="t" href="../pricing/" aria-current="page">Pricing</a><a class="t" href="../guides/">Guides</a><a class="t" href="../faq/">FAQ</a><a class="t" href="../about/">About</a><a class="btn" href="../start/">Claim my free preview</a></nav>
 </div></header>
-<main>
+<main id="main">
 <style>
 .phero .blob{background:#ffd27a;right:-140px;top:-140px}
-.plans{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));padding:20px 0 70px}
-.plan{border:1.5px solid var(--line);border-radius:26px;padding:32px;display:flex;flex-direction:column;gap:6px;transition:transform .35s var(--ease),box-shadow .35s}
+.plans{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));padding:30px 0 30px}
+.plan{border:1.5px solid var(--line);border-radius:26px;padding:30px;display:flex;flex-direction:column;gap:6px;position:relative;background:#fff;transition:transform .35s var(--ease),box-shadow .35s,border-color .3s}
 .plan:hover{transform:translateY(-6px);box-shadow:0 30px 60px -36px rgba(14,14,18,.45)}
-.plan.main{border:2px solid var(--ink);position:relative}
-.plan.main .flag{position:absolute;top:-14px;left:28px;background:var(--hot);color:#fff;font-weight:700;font-size:13px;padding:5px 12px;border-radius:999px}
-.plan .a{font:800 64px/1 'Inter Tight';letter-spacing:-.04em;margin:12px 0 4px}
-.plan .a small{font:600 17px Inter;color:var(--soft);letter-spacing:0}
-.plan ul{list-style:none;display:grid;gap:10px;margin:18px 0 26px;flex:1}
+.plan.main{border:2px solid var(--ink)}
+.plan.pick{border-color:var(--hot);box-shadow:0 0 0 3px rgba(255,77,46,.25)}
+.plan .flag{position:absolute;top:-14px;left:26px;background:var(--hot);color:#fff;font-weight:700;font-size:13px;padding:5px 12px;border-radius:999px}
+.plan .a{font:800 60px/1 'Inter Tight';letter-spacing:-.04em;margin:12px 0 4px}
+.plan .a small{font:600 16px Inter;color:var(--soft);letter-spacing:0}
+.plan ul{list-style:none;display:grid;gap:10px;margin:18px 0 24px;flex:1}
 .plan li{padding-left:30px;position:relative}
 .plan li::before{content:"";position:absolute;left:2px;top:6px;width:14px;height:8px;border-left:3px solid var(--hot);border-bottom:3px solid var(--hot);transform:rotate(-45deg)}
-table.cmp{width:100%;border-collapse:collapse;font-size:16px}
-.cmp th,.cmp td{padding:16px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-.cmp thead th{font:800 18px 'Inter Tight';background:var(--warm)}
-.cmp thead th:first-child{border-radius:14px 0 0 0}.cmp thead th:last-child{border-radius:0 14px 0 0}
+.plan li.no{color:#9a9ba3}.plan li.no::before{border-color:#c9c9cf;transform:none;border-bottom:0;width:12px;height:3px;background:#c9c9cf;border-left:0;top:11px}
+.care{display:grid;gap:20px;align-items:center;background:var(--warm);border-radius:26px;padding:30px;margin:10px 0 70px}
+@media(min-width:860px){.care{grid-template-columns:1.2fr 1fr auto}}
+.care .a{font:800 48px/1 'Inter Tight';letter-spacing:-.03em}
+.est{display:grid;gap:26px;padding:0 0 80px}
+@media(min-width:960px){.est{grid-template-columns:1.3fr 1fr;align-items:start}}
+.est .q{display:grid;gap:18px;border:1.5px solid var(--line);border-radius:24px;padding:28px}
+.est .q b{font:800 19px 'Inter Tight'}
+.est .out{position:sticky;top:96px;background:var(--ink);color:#fff;border-radius:24px;padding:30px;display:grid;gap:12px}
+.est .out .tier{font:800 22px 'Inter Tight';color:#ffb4a3}
+.est .out .tot{font:800 64px/1 'Inter Tight';letter-spacing:-.04em}
+.est .out .line{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:#c7c8cf;border-bottom:1px solid #2a2b33;padding:6px 0}
+.est .out .why{font-size:15px;color:#c7c8cf}
+.adds{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin:26px 0 80px}
+.adds .card b{font:800 19px 'Inter Tight'}
+.adds .pr{font:800 26px 'Inter Tight';color:var(--hot);margin:6px 0}
+table.cmp{width:100%;border-collapse:collapse;font-size:16px;min-width:640px}
+.cmp th,.cmp td{padding:15px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.cmp thead th{font:800 17px 'Inter Tight';background:var(--warm)}
 .cmp td.y{color:var(--hot);font-weight:700}
 .scroll{overflow-x:auto}
-.faq{padding:80px 0}
-.faq .list{display:grid;gap:10px;max-width:860px;margin-top:24px}
-.faq details{border:1.5px solid var(--line);border-radius:16px;padding:18px 22px;transition:border-color .2s}
-.faq details[open]{border-color:var(--ink)}
-.faq summary{font:700 18px 'Inter Tight';cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
-.faq summary::after{content:"+";font-size:24px;line-height:1;transition:transform .3s}
-.faq details[open] summary::after{transform:rotate(45deg)}
-.faq p{color:var(--soft);margin-top:10px}
 </style>
 <section class="phero"><span class="blob"></span><div class="wrap">
+  <div class="crumbs rv"><a href="../">Home</a> / Pricing</div>
   <span class="kick rv">Pricing</span>
-  <h1 class="split">Simple pricing. Nothing upfront.</h1>
-  <p class="lead rv" style="--d:.3s">You see your site before you pay anything. If you keep it, it's one payment. Hosting is optional and costs less than a coffee a month.</p>
+  <h1 class="split">Pick a size. Pay once. See it first.</h1>
+  <p class="lead rv" style="--d:.3s">Every plan starts with a free preview of your actual site. If you keep it, you pay once. The care plan is optional.</p>
 </div></section>
-<section><div class="wrap"><div class="plans">
-  <div class="plan main rv"><span class="flag">Most businesses</span><b style="font:800 22px 'Inter Tight'">Your website</b><div class="a">$499 <small>one time</small></div><p style="color:var(--soft)">A complete custom site, yours to keep.</p><ul><li>Custom design for your business</li><li>Mobile-first and fast</li><li>Click-to-call, booking, quotes or menu</li><li>Photo gallery and service area</li><li>Changes before launch included</li></ul><a class="btn" href="../#claim">Claim my free preview <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-  <div class="plan rv" style="--d:.1s"><b style="font:800 22px 'Inter Tight'">Hosting &amp; updates</b><div class="a">$4.99 <small>/ month</small></div><p style="color:var(--soft)">Optional. Cancel any time.</p><ul><li>We keep your site online and fast</li><li>Small text and photo updates</li><li>Help connecting your own domain</li><li>Secure HTTPS included</li></ul><a class="btn line" href="../#claim">Ask about hosting</a></div>
-  <div class="plan rv" style="--d:.2s"><b style="font:800 22px 'Inter Tight'">Bigger sites</b><div class="a" style="font-size:44px">Custom quote</div><p style="color:var(--soft)">For businesses that need more.</p><ul><li>Multiple pages and locations</li><li>Online ordering or larger menus</li><li>Extra galleries or service pages</li><li>Price shown on your preview first</li></ul><a class="btn line" href="mailto:luke@serecloud.com?subject=Bigger%20website">Email us</a></div>
-</div></div></section>
 <section><div class="wrap">
+  <div class="plans" id="plans">
+    <div class="plan rv" data-t="starter"><b style="font:800 22px 'Inter Tight'">Starter</b><div class="a">$499 <small>one time</small></div><p style="color:var(--soft)">One page that does the job beautifully.</p><ul><li>Single-page custom design</li><li>Click-to-call and tap-to-email</li><li>Services, hours and service area</li><li>Up to 6 of your photos</li><li>Changes before launch</li><li class="no">Extra pages</li><li class="no">Booking or ordering</li></ul><a class="btn line" href="../start/?plan=starter">Start with Starter</a></div>
+    <div class="plan main rv" style="--d:.1s" data-t="growth"><span class="flag">Most popular</span><b style="font:800 22px 'Inter Tight'">Growth</b><div class="a">$899 <small>one time</small></div><p style="color:var(--soft)">Room to show everything you do.</p><ul><li>Up to 5 pages</li><li>Everything in Starter</li><li>Photo gallery and before &amp; afters</li><li>Reviews section for your real customers</li><li>Contact or quote request form</li><li>Search-friendly page titles</li><li class="no">Booking or ordering</li></ul><a class="btn" href="../start/?plan=growth">Start with Growth <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <div class="plan rv" style="--d:.2s" data-t="pro"><b style="font:800 22px 'Inter Tight'">Pro</b><div class="a">$1,499 <small>one time</small></div><p style="color:var(--soft)">For businesses that take bookings or orders.</p><ul><li>Up to 10 pages</li><li>Everything in Growth</li><li>Online booking or ordering setup</li><li>Price calculator or quote builder</li><li>Menus, schedules or price lists</li><li>Multiple locations</li></ul><a class="btn line" href="../start/?plan=pro">Start with Pro</a></div>
+  </div>
+  <div class="care rv"><div><span class="kick">Care plan · optional</span><h3 style="font-size:28px">We keep it fast, safe and up to date.</h3><p style="color:var(--soft);margin-top:8px">Hosting, security, small text and photo changes each month, and help with your domain. Cancel any time; we'll hand you your site's files.</p></div><div class="a">$19<small style="font:600 16px Inter;color:var(--soft)"> / month</small></div><a class="btn dark" href="../start/">Add it later, no rush</a></div>
+</div></section>
+
+<section><div class="wrap">
+  <span class="kick rv">Estimate</span>
+  <h2 class="h2 split">What would my site cost?</h2>
+  <p class="lead rv" style="margin-bottom:26px">Answer three quick questions. Your exact price is always on your preview before you pay.</p>
+  <div class="est">
+    <div class="q rv">
+      <div><b>How many pages do you need?</b><div class="pills" id="qPages" style="margin-top:10px"><button aria-pressed="true" data-v="1">Just one</button><button aria-pressed="false" data-v="5">2 to 5</button><button aria-pressed="false" data-v="10">6 to 10</button></div></div>
+      <div><b>What should customers be able to do?</b><div class="pills" id="qFeat" style="margin-top:10px">
+        <label><input type="checkbox" value="call" checked>Call or email you</label><label><input type="checkbox" value="gallery">See a photo gallery</label><label><input type="checkbox" value="form">Request a quote</label><label><input type="checkbox" value="book">Book online</label><label><input type="checkbox" value="order">Order online</label><label><input type="checkbox" value="calc">Get an instant price</label><label><input type="checkbox" value="locs">Choose a location</label></div></div>
+      <div><b>Extras</b><div class="pills" id="qAdd" style="margin-top:10px">
+        <label><input type="checkbox" value="logo">Logo design (+$149)</label><label><input type="checkbox" value="gbp">Google Business Profile setup (+$99)</label><label><input type="checkbox" value="copy">We write all your text (+$99)</label><label><input type="checkbox" value="care">Care plan ($19/mo)</label></div></div>
+    </div>
+    <aside class="out rv r" aria-live="polite"><span style="font-size:14px;color:#c7c8cf">Recommended</span><span class="tier" id="oTier">Starter</span><span class="tot" id="oTot">$499</span><div id="oLines"></div><p class="why" id="oWhy"></p><a class="btn" id="oGo" href="../start/?plan=starter">Claim my free preview <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><small style="color:#9a9ba3">Estimate only. You see your exact price on your preview first.</small></aside>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <span class="kick rv">Add-ons</span>
+  <h2 class="h2 split">Extras, when you want them.</h2>
+  <div class="adds">
+    <div class="card rv"><b>Logo design</b><div class="pr">$149</div><p>A clean, simple logo in three color versions, ready for your site, signs and social.</p></div>
+    <div class="card rv" style="--d:.08s"><b>Google Business Profile</b><div class="pr">$99</div><p>We set up or tidy your Google listing so it matches your new site.</p></div>
+    <div class="card rv" style="--d:.16s"><b>Copywriting</b><div class="pr">$99</div><p>We write every headline and paragraph in your voice. You approve it all.</p></div>
+    <div class="card rv" style="--d:.24s"><b>Extra page</b><div class="pr">$79</div><p>Need one more page than your plan includes? Add it any time.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap" style="padding-bottom:90px">
   <span class="kick rv">Compare</span>
   <h2 class="h2 split">How SereCloud stacks up.</h2>
   <div class="scroll rv" style="margin-top:24px"><table class="cmp"><thead><tr><th></th><th>SereCloud</th><th>Typical agency</th><th>Do it yourself</th></tr></thead><tbody>
     <tr><td>See it before paying</td><td class="y">Yes</td><td>No</td><td>Yes</td></tr>
-    <tr><td>Upfront deposit</td><td class="y">None</td><td>Often 50%</td><td>Monthly fee</td></tr>
+    <tr><td>Upfront deposit</td><td class="y">None</td><td>Often required</td><td>Monthly fee</td></tr>
     <tr><td>Your time needed</td><td class="y">Minutes</td><td>Meetings and forms</td><td>Days to weeks</td></tr>
     <tr><td>Who designs it</td><td class="y">We do</td><td>They do</td><td>You do</td></tr>
     <tr><td>Contract</td><td class="y">None</td><td>Usually</td><td>Subscription</td></tr>
   </tbody></table></div>
+  <p class="rv" style="margin-top:22px;color:var(--soft)">More questions? <a href="../faq/">Read the FAQ</a>.</p>
 </div></section>
-<section class="faq"><div class="wrap">
-  <span class="kick rv">Questions</span>
-  <h2 class="h2 split">Good to know before you start.</h2>
-  <div class="list">
-    <details class="rv"><summary>Is the preview really free?</summary><p>Yes. Looking costs nothing and there's no obligation. If it isn't for you, ignore it or reply STOP and we won't contact you again.</p></details>
-    <details class="rv"><summary>Do I need my own domain?</summary><p>No, but you can use one. New domains usually cost about $10 to $15 a year from any registrar, and we'll help you connect it.</p></details>
-    <details class="rv"><summary>What if I want changes later?</summary><p>Changes before launch are included. After launch, small updates are part of the hosting plan; bigger changes are quoted first.</p></details>
-    <details class="rv"><summary>How do I pay?</summary><p>By card through Stripe, a secure payment service used by millions of businesses. We never see your card number.</p></details>
-    <details class="rv"><summary>Can I cancel hosting?</summary><p>Any time. If you cancel, we can hand over your site's files so you can host it yourself.</p></details>
-  </div>
-</div></section>
+<script>
+{
+const $=id=>document.getElementById(id);
+const fmt=n=>'$'+n.toLocaleString();
+const TIERS={starter:['Starter',499],growth:['Growth',899],pro:['Pro',1499]};
+const ADD={logo:['Logo design',149],gbp:['Google Business Profile setup',99],copy:['Copywriting',99]};
+$('qPages').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('qPages').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));calc();});
+document.querySelectorAll('#qFeat input,#qAdd input').forEach(i=>i.addEventListener('change',calc));
+function calc(){
+  const pages=+$('qPages').querySelector('[aria-pressed=true]').dataset.v;
+  const f=[...document.querySelectorAll('#qFeat input:checked')].map(i=>i.value);
+  const a=[...document.querySelectorAll('#qAdd input:checked')].map(i=>i.value);
+  let t='starter',why='One page covers what you need.';
+  if(pages>1||f.includes('gallery')||f.includes('form')){t='growth';why=pages>1?'You need more than one page.':'A gallery or quote form fits best on Growth.';}
+  if(pages>5||['book','order','calc','locs'].some(x=>f.includes(x))){t='pro';why=pages>5?'You need more than five pages.':'Booking, ordering, instant prices or locations come with Pro.';}
+  let tot=TIERS[t][1];let lines=`<div class="line"><span>${TIERS[t][0]} website</span><span>${fmt(TIERS[t][1])}</span></div>`;
+  a.filter(x=>ADD[x]).forEach(x=>{tot+=ADD[x][1];lines+=`<div class="line"><span>${ADD[x][0]}</span><span>${fmt(ADD[x][1])}</span></div>`;});
+  if(a.includes('care'))lines+=`<div class="line"><span>Care plan</span><span>$19/mo</span></div>`;
+  $('oTier').textContent=TIERS[t][0];$('oTot').textContent=fmt(tot);$('oLines').innerHTML=lines;$('oWhy').textContent=why;
+  $('oGo').href='../start/?plan='+t+(a.length?'&extras='+a.join(','):'');
+  document.querySelectorAll('#plans .plan').forEach(p=>p.classList.toggle('pick',p.dataset.t===t));
+}
+calc();
+}
+</script>
 </main>
 <section class="cta-final" id="claim">
   <span class="ring" style="width:520px;height:520px;right:-160px;top:-180px"></span><span class="ring" style="width:300px;height:300px;left:-90px;bottom:-120px;animation-delay:2s"></span>
   <div class="wrap">
-    <div class="rv"><h2>Claim your free website preview.</h2><p>Email us your business name and town. We build your preview and send you the link, usually within a day or two. You only pay if you keep it.</p></div>
-    <div class="box rv r"><b style="font:800 21px 'Inter Tight'">Start here</b><a class="btn dark" href="mailto:luke@serecloud.com?subject=Free%20website%20preview&amp;body=Business%20name%3A%0ATown%3A%0AWhat%20you%20do%3A">Email luke@serecloud.com <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><small>Business name, town and what you do. That's all we need.</small></div>
+    <div class="rv"><h2>Claim your free website preview.</h2><p>Tell us about your business in about a minute. We build your preview and send you the link, usually within a day or two. You only pay if you keep it.</p></div>
+    <div class="box rv r"><b style="font:800 21px 'Inter Tight'">Start here</b><a class="btn dark" href="../start/">Claim my free preview <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><small style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">Prefer email? <a href="mailto:luke@serecloud.com">luke@serecloud.com</a><button class="copy" data-copy="luke@serecloud.com">Copy</button></small></div>
   </div>
 </section>
 <footer class="site"><div class="wrap">
-  <div><a class="logo" href="../" style="margin-bottom:10px"><svg width="30" height="30" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#0e0e12"/><path d="M10 23a5 5 0 0 1 .7-9.95A6.5 6.5 0 0 1 23.3 12a5.5 5.5 0 0 1 .7 11z" fill="#ff4d2e"/></svg>SereCloud</a><p>Websites for local businesses, built before you pay.</p></div>
+  <div><a class="logo" href="../" style="margin-bottom:10px"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#0e0e12"/><path d="M19 44a9 9 0 0 1 1.2-17.9A12.5 12.5 0 0 1 44.4 23a10.5 10.5 0 0 1 .6 21z" fill="#ff4d2e"/><path d="M27 37.5c2.4 2.2 7.6 2.2 10 0" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/><path d="M48 9l1.6 4.4L54 15l-4.4 1.6L48 21l-1.6-4.4L42 15l4.4-1.6z" fill="#ffd84a"/></svg>SereCloud</a><p>Websites for local businesses, built before you pay.</p><p style="margin-top:10px"><a href="mailto:luke@serecloud.com" style="display:inline;font-weight:600;color:var(--ink)">luke@serecloud.com</a></p></div>
   <div><b>Explore</b><a href="../designs/">Designs</a><a href="../process/">How it works</a><a href="../pricing/">Pricing</a><a href="../about/">About</a></div>
-  <div><b>Contact</b><a href="mailto:luke@serecloud.com">luke@serecloud.com</a><a href="../#claim">Claim a free preview</a></div>
-  <div class="base">© <span data-year>2026</span> SereCloud. Payments are processed securely by Stripe.</div>
+  <div><b>Help</b><a href="../faq/">FAQ</a><a href="../guides/">Guides</a><a href="../guides/connect-your-domain/">Connect your domain</a><a href="../start/">Claim a free preview</a></div>
+  <div class="base">© <span data-year>2026</span> SereCloud. Payments are processed securely by Stripe. Sample designs show made-up businesses.</div>
 </div></footer>
 <script src="../assets/site.js"></script>
 </body>

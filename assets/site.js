@@ -34,3 +34,16 @@ fill('tick1',kinds);fill('tick2',feats);
 /* year */
 document.querySelectorAll('[data-year]').forEach(e=>e.textContent=new Date().getFullYear());
 }
+{
+/* progress bar, back to top, mobile CTA, copy email, toast */
+const bar=document.createElement('div');bar.className='progress';document.body.appendChild(bar);
+const up=document.createElement('button');up.className='toTop';up.setAttribute('aria-label','Back to top');up.innerHTML='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>';document.body.appendChild(up);
+up.addEventListener('click',()=>scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}));
+const root=document.querySelector('[data-root]');const base=root?root.dataset.root:'';
+let mbar=null;if(!document.body.hasAttribute('data-nombar')){mbar=document.createElement('div');mbar.className='mbar';mbar.innerHTML=`<a class="btn" href="${base}start/">Claim my free preview</a>`;document.body.appendChild(mbar);}
+const tick=()=>{const h=document.documentElement.scrollHeight-innerHeight;bar.style.width=(h>0?scrollY/h*100:0)+'%';up.classList.toggle('on',scrollY>900);if(mbar)mbar.classList.toggle('on',scrollY>600);};
+addEventListener('scroll',tick,{passive:true});tick();
+const toast=document.createElement('div');toast.className='toast';toast.setAttribute('role','status');document.body.appendChild(toast);
+window.sereToast=m=>{toast.textContent=m;toast.classList.add('on');clearTimeout(window.__tt);window.__tt=setTimeout(()=>toast.classList.remove('on'),2200);};
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);sereToast('Copied '+b.dataset.copy);}catch(e){sereToast('Copy blocked, select it instead');}}));
+}
